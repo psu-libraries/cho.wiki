@@ -67,6 +67,10 @@ Information about the aspects of an individual file, such as its size, compositi
 
 The concrete, real-world data that represents the work type.
 
+### workflow
+
+Set of actions applied to works when they are added to collections. Every work must have a workflow, but that workflow is determined by the collection to which the work is added.
+
 ### work type
 
 A generic model of a kind of work. It encompasses the concept of a SIP, but it is defines the metadata, display, and processing schemas that apply to a given work.
