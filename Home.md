@@ -1,1 +1,1 @@
-Welcome to the cho-req wiki!
+Welcome to the cho wiki!
