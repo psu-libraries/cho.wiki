@@ -132,11 +132,11 @@
   - Use / re-use conditions / rights-statements UI improvements
   - Metadata editing improvements
 
-- CHO 3.X
+- **CHO 3.X**
   - Geo-referencing maps
   - Integration with 4Winds for library displays
   - Integration with Canvas for use in learning modules
   - Discovery
     - Serendipity
     - Related works, suggested works in CHO
-    - Related works, suggested works in library catalog and archivesspace
+    - Related works, suggested works in library catalog and ArchivesSpace
