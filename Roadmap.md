@@ -1,4 +1,4 @@
-# CHO Roadmap
+# CHO Feature Roadmap
 
 - [**MVP 0.1  - Simple collections and works** [March 9, 2018]](https://github.com/psu-libraries/cho/milestone/6)
   - create archival and library collections
