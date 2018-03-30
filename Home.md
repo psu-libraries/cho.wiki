@@ -1,1 +1,5 @@
-Welcome to the cho wiki!
+[**Home**](https://github.com/psu-libraries/cho/wiki)
+ * [Development Setup](Development-Setup)
+ * [Glossary](Glossary)
+ * [Metadata](Metadata)
+ * [Roadmap](Roadmap)
