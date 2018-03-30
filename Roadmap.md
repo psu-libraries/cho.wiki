@@ -1,6 +1,6 @@
 # CHO Roadmap
 
-- **MVP 0.1  - Simple collections and works** [March 9, 2018]
+- [**MVP 0.1  - Simple collections and works** [March 9, 2018]](https://github.com/psu-libraries/cho/milestone/6)
   - create archival and library collections
   - create simple works
   - work-types with metadata schema
@@ -8,7 +8,7 @@
   - authentication with admin and public roles
   - basic catalog with search
 ​
-- **MVP 0.2 - Compound works, basic files, and batch load** [May 18, 2018]
+- [**MVP 0.2 - Compound works, basic files, and batch load** [May 18, 2018]](https://github.com/psu-libraries/cho/milestone/7)
   - create compound works, including structured
   - delete works
   - attach and remove files
@@ -17,31 +17,31 @@
   - batch delete works
   - Basic analytics
 
-- **MVP 0.3 - Curated collections, gallery view, advanced search** [July 27, 2018]
+- [**MVP 0.3 - Curated collections, gallery view, advanced search** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
   - create curated collections
   - gallery view for catalog
   - technical metadata for files
   - Index files with machine extractable text
    ​
-- **MVP 0.4 - Advanced file support, import and exports, OAI-PMH** [October 5, 2018]
+- [**MVP 0.4 - Advanced file support, import and exports, OAI-PMH** [October 5, 2018]](https://github.com/psu-libraries/cho/milestone/10)
   - Support for large files, import and download
   - Downloading works and files
   - OAI-PMH
   - export metadata for collections and works
   ​
-- **MVP 0.5 - Content playback support for simple works, Collection and work landing pages, Integration** [December 14, 2018]
+- [**MVP 0.5 - Content playback support for simple works, Collection and work landing pages, Integration** [December 14, 2018]](https://github.com/psu-libraries/cho/milestone/11)
   -  Display/play image/media files on simple works
   - Ask a Librarian
   - Fuller analytics
   - Improved collection and work pages
   - Auto-suggest controlled vocabularies
    ​
-- **MVP 0.6 - Visibility options, content playback support for compound works, home page** [March 15, 2019]
+- [**MVP 0.6 - Visibility options, content playback support for compound works, home page** [March 15, 2019]](https://github.com/psu-libraries/cho/milestone/12)
   - Visibility options for files, works, and collections
   - Display/play images/media files on compound works
   - Home page
 ​
-- **MVP 0.7 - Workflows, meaningful URLs, administrative metadata** [May 24, 2019]
+- [**MVP 0.7 - Workflows, meaningful URLs, administrative metadata** [May 24, 2019]](https://github.com/psu-libraries/cho/milestone/13)
   - Mediated workflows
   - Semantic URLs
   - Administrative metadata and files for collections and collections
