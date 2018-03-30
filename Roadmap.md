@@ -131,7 +131,8 @@
   - User downloading to the cloud
   - Use / re-use conditions / rights-statements UI improvements
   - Metadata editing improvements
-  - 3.0 Release
+
+- CHO 3.X
   - Geo-referencing maps
   - Integration with 4Winds for library displays
   - Integration with Canvas for use in learning modules
