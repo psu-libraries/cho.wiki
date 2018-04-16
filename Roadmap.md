@@ -8,8 +8,7 @@
   - authentication with admin and public roles
   - basic catalog with search
 ​
-- [**MVP 0.2 - Compound works, basic files, and batch load** [May 18, 2018]](https://github.com/psu-libraries/cho/milestone/7)
-  - create compound works, including structured
+- [**MVP 0.2 - Basic files and batch actions** [May 18, 2018]](https://github.com/psu-libraries/cho/milestone/7)
   - delete works
   - attach and remove files
   - batch import works
@@ -17,11 +16,13 @@
   - batch delete works
   - Basic analytics
 
-- [**MVP 0.3 - Curated collections, gallery view, advanced search** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
+- [**MVP 0.3 - Compound works, curated collections, gallery view, advanced search** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
+  - create compound works, including structured
   - create curated collections
   - gallery view for catalog
   - technical metadata for files
   - Index files with machine extractable text
+  - Search within files, within collections, and across collections
    ​
 - [**MVP 0.4 - Advanced file support, import and exports, OAI-PMH** [October 5, 2018]](https://github.com/psu-libraries/cho/milestone/10)
   - Support for large files, import and download
