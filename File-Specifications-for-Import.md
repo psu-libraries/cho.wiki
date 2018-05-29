@@ -1,4 +1,5 @@
-# DRAFT
+<span style="color:red, font-weight:bold">DRAFT</span><br>
+
 Files for import into CHO should conform to the following specifications. Each batch of files `collectionID_YYYY-MM-DD` being should be [bagged](https://en.wikipedia.org/wiki/BagIt) with the data directory including all content. These specs apply to all work types and work types do not have file format requirements. 
 
 ## File Suffixes
@@ -101,14 +102,14 @@ Files for import into CHO should conform to the following specifications. Each b
 </pre>
 
 ## Notes
-- import = ingest, upload, stage, batch load
+- This specification speaks to the import file structure only, files will be organized and stored differently natively in CHO. Persistence to permanent storage may also be organized differently (1.x feature).
+- There are examples of a two-sided audio recording as both a simple work and nested work. This is to show that you can do it both ways, the difference is in the level of description. As a nested work, metadata can be added at the parent and child levels.
+- The collection directory may or only include a thumbnail or may be omitted.
+
+## Dev Notes
 - `_service` and `_thumb` files are included here for reference. In MVP, they will always be pre-supplied and never generated. In CHO 1.x, they will be generated *if not present* during import. (If present during import, use supplied files and do not generate.)
   - When generating `_service` files, always use `_redacted`, if present.
-- This specification speaks to the import file structure only, files will be organized and stored differently natively in CHO. Persistence to permanent storage may also be organized differently (1.x feature).
 - The checksum provided in manifest-md5.txt should be used confirm fixity once the files are imported to CHO and saved in the technical metadata.
   - MD5 is okay to check fixity for file transfer, but not long-term storage. After ingest, all files should have an SHA-256 checksum generated and saved in the technical metadata for use in ongoing fixity processes. (1.x feature)
-- The collection directory may or only include a thumbnail or may be omitted.
-- If no `_thumb` is included for a moving image or audio work, please use `_front.jpg` if available.
 - A staging directory is on Isilon, connected via SMB (mapped network drive, connect to server) to upload files. CHO will mount the same directory (NFS) to read the files for import. After a user has completed the import process in the CHO GUI, the files will be deleted from the staging directory.
-- If the universal viewer is capable of rendering the files, it should use `_service` files and generate downloadable derivatives on the fly for image-based work types(1.x feature). Audio and moving image work types will come pre-supplied with an access derivative for user download
-- Yes, there is both a simple work and nested work example of a two-sided audio recording. This is to show that you can do it both ways, the difference is in the level of description. As a nested work, metadata can be added at the parent or child levels.
+- If the universal viewer is capable of rendering the files, it should use `_service` files and generate downloadable derivatives on the fly for image-based work types (1.x feature). Audio and moving image work types will come pre-supplied with an access derivative for user download.
