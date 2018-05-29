@@ -30,6 +30,29 @@ Files for import into CHO should conform to the following specifications. Each b
                 |-- objectID_text.txt
                 |-- objectID_thumb.jpg
 </pre>
+### Simple Work: Folder of manuscript materials
+<pre>
+|-- choStaging/
+    |-- collectionID_YYYY-MM-DD/
+        |-- bag-info.txt
+        |-- bagit.txt
+        |-- manifest-md5.txt
+        |-- tagmanifest-md5.txt
+        |-- data/
+            |-- objectID/
+                |-- objectID_service.pdf
+                |-- objectID_text.txt
+                |-- objectID_thumb.jpg
+                    |-- objectID_00001_01_preservation.tif
+                    |-- objectID_00001_01_preservation_redacted.tif
+                    |-- objectID_00001_02_preservation.tif
+                    |-- objectID_00002_01_preservation.tif
+                    |-- objectID_00002_02_preservation.tif
+                    |-- objectID_00001_01_service.jp2
+                    |-- objectID_00001_02_service.jp2
+                    |-- objectID_00002_01_service.jp2
+                    |-- objectID_00002_02_service.jp2
+</pre>
 ### Simple Work: Two-sided audio recording
 <pre>
 |-- choStaging/
@@ -103,7 +126,7 @@ Files for import into CHO should conform to the following specifications. Each b
 
 ## Notes
 - This specification speaks to the import file structure only, files will be organized and stored differently natively in CHO. Persistence to permanent storage may also be organized differently (1.x feature).
-- There are examples of a two-sided audio recording as both a simple work and nested work. This is to show that you can do it both ways, the difference is in the level of description. As a nested work, metadata can be added at the parent and child levels.
+- Some examples are modeled as both simple and nested works. The main difference between simple and nested works is in the level of description. Additional metadata can be added to any nested work; if the curator would like to have more than an aggregate desription. nested works are needed.
 - The collection directory may or only include a thumbnail or may be omitted.
 
 ## Dev Notes
