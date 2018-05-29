@@ -14,7 +14,7 @@ Files for import into CHO should conform to the following specifications. Each b
 
 ## Example Directory and File Structures
 
-### Simple Work
+### Simple Work: One-sided photograph
 <pre>
 |-- choStaging/
     |-- collectionID_YYYY-MM-DD/
@@ -30,7 +30,26 @@ Files for import into CHO should conform to the following specifications. Each b
                 |-- objectID_text.txt
                 |-- objectID_thumb.jpg
 </pre>
-### Nested Work (1)
+### Simple Work: Two-sided audio recording
+<pre>
+|-- choStaging/
+    |-- collectionID_YYYY-MM-DD/
+        |-- bag-info.txt
+        |-- bagit.txt
+        |-- manifest-md5.txt
+        |-- tagmanifest-md5.txt
+        |-- data/
+            |-- objectID/
+                |-- objectID_00001_preservation.wav
+                |-- objectID_00001_front.jpg
+                |-- objectID_00002_preservation.wav
+                |-- objectID_00002_front.jpg
+                |-- objectID_service.flac
+                |-- objectID_access.mp3
+                |-- objectID_text.txt
+                |-- objectID_thumb.jpg
+</pre>
+### Nested Work: Folder of manuscript materials
 <pre>
 |-- choStaging/
     |-- collectionID_YYYY-MM-DD/
@@ -56,19 +75,8 @@ Files for import into CHO should conform to the following specifications. Each b
                         |-- objectID_00002_01_service.jp2
                         |-- objectID_00002_02_service.jp2
                         |-- objectID_00002_thumb.jpg
-                    |-- objectID_00003/
-                        |-- objectID_00003_01_preservation.tif
-                        |-- objectID_00003_02_preservation.tif
-                        |-- objectID_00003_03_preservation.tif
-                        |-- objectID_00003_03_preservation_redacted.tif
-                        |-- objectID_00003_04_preservation.tif
-                        |-- objectID_00003_01_service.jp2
-                        |-- objectID_00003_02_service.jp2
-                        |-- objectID_00003_03_service.jp2
-                        |-- objectID_00003_04_service.jp2
-                        |-- objectID_00003_thumb.jpg
 </pre>
-### Nested Work (2)
+### Nested Work: Two-sided audio recording
 <pre>
 |-- choStaging/
     |-- collectionID_YYYY-MM-DD/
@@ -104,3 +112,4 @@ Files for import into CHO should conform to the following specifications. Each b
 - If no `_thumb` is included for a moving image or audio work, please use `_front.jpg` if available.
 - A staging directory is on Isilon, connected via SMB (mapped network drive, connect to server) to upload files. CHO will mount the same directory (NFS) to read the files for import. After a user has completed the import process in the CHO GUI, the files will be deleted from the staging directory.
 - If the universal viewer is capable of rendering the files, it should use `_service` files and generate downloadable derivatives on the fly for image-based work types(1.x feature). Audio and moving image work types will come pre-supplied with an access derivative for user download
+- Yes, there is both a simple work and nested work example of a two-sided audio recording. This is to show that you can do it both ways, the difference is in the level of description. As a nested work, metadata can be added at the parent or child levels.
