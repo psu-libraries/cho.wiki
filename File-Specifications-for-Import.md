@@ -1,5 +1,4 @@
-# DRAFT -- CHO SIP Specification (Files) -- DRAFT
-
+# DRAFT
 Files for import into CHO should conform to the following specifications. Each batch of files `collectionID_YYYY-MM-DD` being should be [bagged](https://en.wikipedia.org/wiki/BagIt) with the data directory including all content. These specs apply to all work types and work types do not have file format requirements. 
 
 ## File Suffixes
