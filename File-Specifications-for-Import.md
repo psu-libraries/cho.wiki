@@ -29,14 +29,46 @@ Files for import into CHO should conform to the following specifications. Each b
                 |-- objectID_service.jp2
                 |-- objectID_text.txt
                 |-- objectID_thumb.jpg
+</pre>
+### Nested Work (1)
+<pre>
+|-- choStaging/
+    |-- collectionID_YYYY-MM-DD/
+        |-- bag-info.txt
+        |-- bagit.txt
+        |-- manifest-md5.txt
+        |-- tagmanifest-md5.txt
+        |-- data/
             |-- objectID/
-                |-- objectID_preservation.tif
-                |-- objectID__preservation_redacted.tif
-                |-- objectID_service.jp2
+                |-- objectID_service.pdf
                 |-- objectID_text.txt
                 |-- objectID_thumb.jpg
+                    |-- objectID_00001/
+                        |-- objectID_00001_01_preservation.tif
+                        |-- objectID_00001_01_preservation_redacted.tif
+                        |-- objectID_00001_02_preservation.tif
+                        |-- objectID_00001_01_service.jp2
+                        |-- objectID_00001_02_service.jp2
+                        |-- objectID_00001_thumb.jpg
+                    |-- objectID_00002/
+                        |-- objectID_00002_01_preservation.tif
+                        |-- objectID_00002_02_preservation.tif
+                        |-- objectID_00002_01_service.jp2
+                        |-- objectID_00002_02_service.jp2
+                        |-- objectID_00002_thumb.jpg
+                    |-- objectID_00003/
+                        |-- objectID_00003_01_preservation.tif
+                        |-- objectID_00003_02_preservation.tif
+                        |-- objectID_00003_03_preservation.tif
+                        |-- objectID_00003_03_preservation_redacted.tif
+                        |-- objectID_00003_04_preservation.tif
+                        |-- objectID_00003_01_service.jp2
+                        |-- objectID_00003_02_service.jp2
+                        |-- objectID_00003_03_service.jp2
+                        |-- objectID_00003_04_service.jp2
+                        |-- objectID_00003_thumb.jpg
 </pre>
-### Nested Work 
+### Nested Work (2)
 <pre>
 |-- choStaging/
     |-- collectionID_YYYY-MM-DD/
@@ -53,16 +85,11 @@ Files for import into CHO should conform to the following specifications. Each b
                 |-- objectID_00001/
                     |-- objectID_00001_preservation.wav
                     |-- objectID_00001_service.flac
-                    |-- objectID_00001_access.mp3
-                    |-- objectID_00001_text.txt
                     |-- objectID_00001_front.jpg
                     |-- objectID_00001_back.jpg
                 |-- objectID_00002/
                     |-- objectID_00002_preservation.wav
                     |-- objectID_00002_service.flac
-                    |-- objectID_00002_access.mp3
-                    |-- objectID_00002_text.txt
-                    |-- objectID_00002_front.jpg
                     |-- objectID_00002_front.jpg
 </pre>
 
