@@ -1,4 +1,4 @@
-<span style="color:red, font-weight:bold">DRAFT</span><br>
+# DRAFT
 
 Files for import into CHO should conform to the following specifications. Each batch of files `collectionID_YYYY-MM-DD` being should be [bagged](https://en.wikipedia.org/wiki/BagIt) with the data directory including all content. These specs apply to all work types and work types do not have file format requirements. 
 
