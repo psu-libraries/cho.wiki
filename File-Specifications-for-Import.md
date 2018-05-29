@@ -25,7 +25,7 @@ Files for import into CHO should conform to the following specifications. Each b
         |-- data/
             |-- objectID/
                 |-- objectID_preservation.tif
-                |-- objectID__preservation_redacted.tif
+                |-- objectID_preservation_redacted.tif
                 |-- objectID_service.jp2
                 |-- objectID_text.txt
                 |-- objectID_thumb.jpg
