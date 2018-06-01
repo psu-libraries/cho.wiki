@@ -11,9 +11,6 @@
  <dt>collection</dt>
  <dd>A collection is an intentional grouping of materials that have associated metadata and usually a workflow. Collections may be archival, library, or curated. All works must have a designated primary collection, child works will inherit properties and requirements, such as whether or not master files (within filesets) should be exposed to the public. Collections may be ordered, though it is not necessary.<dd>
 
- <dt>compound works</dt>
- <dd>Compound works have multiple sides or pages. Compound works may represent an individual item or a single piece of intellectual content that is described at an item-level, but has multiple sides or pages. Compound works may also be an aggregate work (an aggregation of discrete, individual intellectual entities that are described as a single aggregation). E.g. a digitized folder from an archival collection that is described as a folder, an unstructured scrapbook, front and back sides of a digitized sound recording.</dd>
-
  <dt>curated collection</dt>
  <dd>Curated collections are intentionally gathered content around a topic or theme. Curated collections include discrete works from multiple archival or library collections. Curated collections may not serve as a primary collection. Curated collections have no workflow.</dd>
 
@@ -41,6 +38,9 @@
  <dt>metadata schema</dt>
  <dd>A grouping of one or more metadata fields, in a specific order, that are assigned to a given work type and used as properties for any number of works.</dd>
 
+ <dt>nested works</dt>
+ <dd>Nested works are works with subcomponents, where each subcomponent can each have additional metadata. Nested works may represent an individual item, like a book where each page is a nested work or an audio recording that spans 3 cassettes. Nested works may also represent aggregate materials, such as a digitized manuscript folder where each page is a nested work or collection where each folder is a nested work. Whether something should be a simple work or a nested work is a curatorial call.</dd>
+
   <dt>processing schema</dt>
  <dd>A set of operations and procedures applied to the files contained in a work. This could contain concepts associated with an AIP.</dd>
 
@@ -48,10 +48,10 @@
   <dd>Submission information package.</dd>
 
  <dt>simple work</dt>
- <dd>Simple works represent a single-sided, individual item or single piece of intellectual content and are described as such. E.g. a single sided photograph</dd>
+ <dd>Simple works represent one intellectual object description to one or many files.</dd>
 
- <dt>structured compound work</dt>
- <dd>Structured compound works are compound works with additional structure, such as sections or chapters.  Structured compound works may also represent born-digital archival collections. <strong>(Non MVP)</strong></dd>
+ <dt>structured work</dt>
+ <dd>Structured works are works with additional structure, such as sections or chapters.  Structured works may also represent born-digital archival collections. <strong>(Non MVP)</strong></dd>
 
  <dt>technical metadata</dt>
  <dd>Information about the aspects of an individual file, such as its size, composition, and digital structure.</dd>
