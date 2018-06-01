@@ -50,8 +50,8 @@
  <dt>simple work</dt>
  <dd>Simple works represent one intellectual object description to one or many files.</dd>
 
- <dt>structured work</dt>
- <dd>Structured works are works with additional structure, such as sections or chapters.  Structured works may also represent born-digital archival collections. <strong>(Non MVP)</strong></dd>
+ <dt>structured nested work</dt>
+ <dd>Structured nested works are works with additional structure, such as sections or chapters.  Structured nested works may also represent born-digital archival collections. <strong>(Non MVP)</strong></dd>
 
  <dt>technical metadata</dt>
  <dd>Information about the aspects of an individual file, such as its size, composition, and digital structure.</dd>
