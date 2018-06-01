@@ -43,15 +43,15 @@ Files for import into CHO should conform to the following specifications. Each b
                 |-- objectID_service.pdf
                 |-- objectID_text.txt
                 |-- objectID_thumb.jpg
-                    |-- objectID_00001_01_preservation.tif
-                    |-- objectID_00001_01_preservation_redacted.tif
-                    |-- objectID_00001_02_preservation.tif
-                    |-- objectID_00002_01_preservation.tif
-                    |-- objectID_00002_02_preservation.tif
-                    |-- objectID_00001_01_service.jp2
-                    |-- objectID_00001_02_service.jp2
-                    |-- objectID_00002_01_service.jp2
-                    |-- objectID_00002_02_service.jp2
+                |-- objectID_00001_01_preservation.tif
+                |-- objectID_00001_01_preservation_redacted.tif
+                |-- objectID_00001_02_preservation.tif
+                |-- objectID_00002_01_preservation.tif
+                |-- objectID_00002_02_preservation.tif
+                |-- objectID_00001_01_service.jp2
+                |-- objectID_00001_02_service.jp2
+                |-- objectID_00002_01_service.jp2
+                |-- objectID_00002_02_service.jp2
 </pre>
 ### Simple Work: Two-sided audio recording
 <pre>
