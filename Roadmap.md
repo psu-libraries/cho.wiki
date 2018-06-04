@@ -16,11 +16,17 @@
   - batch delete works
 
 - [**MVP 0.3 - Compound works, gallery view, advanced search** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
-  - basic analytics
+  - Better file support
+    - batch import
+    - file names indexed
+    - file characterization and technical metadata
+    - indexing
   - create nested works
-  - technical metadata for files
-  - Index files with machine extractable text
+  - delete collections and their works
+  - LoC EFT support
+  - basic analytics
   - Search within files, within collections, and across collections
+  - Accessibility improvements
    ​
 - [**MVP 0.4 - Advanced file support, import and exports, OAI-PMH** [October 5, 2018]](https://github.com/psu-libraries/cho/milestone/10)
   - Create structured nested works
