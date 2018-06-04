@@ -18,7 +18,6 @@
 - [**MVP 0.3 - Compound works, gallery view, advanced search** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
   - basic analytics
   - create nested works
-  - gallery view for catalog
   - technical metadata for files
   - Index files with machine extractable text
   - Search within files, within collections, and across collections
@@ -43,6 +42,7 @@
   - Home page
 ​
 - [**MVP 0.7 - Workflows, meaningful URLs, administrative metadata** [May 24, 2019]](https://github.com/psu-libraries/cho/milestone/13)
+  - gallery view for catalog
   - Mediated workflows
   - Semantic URLs
   - Administrative metadata and files for collections and collections
