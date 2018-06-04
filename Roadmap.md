@@ -12,12 +12,12 @@
   - delete works
   - attach and remove files
   - batch import works
-  - batch work metadata edit
+  - batch metadata edit
   - batch delete works
-  - Basic analytics
 
 - [**MVP 0.3 - Compound works, curated collections, gallery view, advanced search** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
-  - create compound works, including structured
+  - basic analytics
+  - create nested works
   - create curated collections
   - gallery view for catalog
   - technical metadata for files
@@ -25,6 +25,7 @@
   - Search within files, within collections, and across collections
    ​
 - [**MVP 0.4 - Advanced file support, import and exports, OAI-PMH** [October 5, 2018]](https://github.com/psu-libraries/cho/milestone/10)
+  - Create structured nested works
   - Support for large files, import and download
   - Downloading works and files
   - OAI-PMH
