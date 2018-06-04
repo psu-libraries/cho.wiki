@@ -15,10 +15,9 @@
   - batch metadata edit
   - batch delete works
 
-- [**MVP 0.3 - Compound works, curated collections, gallery view, advanced search** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
+- [**MVP 0.3 - Compound works, gallery view, advanced search** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
   - basic analytics
   - create nested works
-  - create curated collections
   - gallery view for catalog
   - technical metadata for files
   - Index files with machine extractable text
@@ -49,6 +48,7 @@
   - Administrative metadata and files for collections and collections
   ​
 - **CHO 1.X**
+  - Curated collections (mixed provenance, like People's Contest)
   - ARK identifiers
   - JavaScript UI improvements
   - IIIF universal viewer
