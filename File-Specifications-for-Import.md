@@ -124,6 +124,14 @@ Files for import into CHO should conform to the following specifications. Each b
                     |-- objectID_00002_front.jpg
 </pre>
 
+## Example CSV for Import Showing Nested Works
+| work_type | object_type  | member_of_collection_ids             | member_of_work_ids                           | identifier                                         | title                            |
+|-----------|--------------|--------------------------------------|----------------------------------------------|----------------------------------------------------|----------------------------------|
+| generic   | simple       | 74b40138-e7c7-4fd7-badd-264fea1e8aac |                                              | pstsc_01822_99bd77a5e9a492515d6f57cf77940f3e       | Sample Work with File 1          |
+| document  | nested       | 74b40138-e7c7-4fd7-badd-264fea1e8aac |                                              | pstsc_01822_32c8aedb60e56da18178f3620443fc92       | Sample Nested Work               |
+| document  | nested_child | 74b40138-e7c7-4fd7-badd-264fea1e8aac | pstsc_01822_32c8aedb60e56da18178f3620443fc92 | pstsc_01822_32c8aedb60e56da18178f3620443fc92_00001 | "Sample Nested Work, Sub Work 1 |
+| document  | nested_child | 74b40138-e7c7-4fd7-badd-264fea1e8aac | pstsc_01822_32c8aedb60e56da18178f3620443fc92 | pstsc_01822_32c8aedb60e56da18178f3620443fc92_00002 | "Sample Nested Work, Sub Work 2  |
+
 ## Notes
 - This specification speaks to the import file structure only, files will be organized and stored differently natively in CHO. Persistence to permanent storage may also be organized differently (1.x feature).
 - Some examples are modeled as both simple and nested works. The main difference between simple and nested works is in the level of description. Additional metadata can be added to any nested work; if the curator would like to have more than an aggregate desription. nested works are needed.
