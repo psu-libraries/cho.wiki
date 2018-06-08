@@ -66,7 +66,7 @@ Files for import into CHO should conform to the following specifications. Each b
                 |-- objectID_00001_preservation.wav
                 |-- objectID_00001_front.jpg
                 |-- objectID_00002_preservation.wav
-                |-- objectID_00002_front.jpg
+                |-- objectID_00002_back.jpg
                 |-- objectID_service.flac
                 |-- objectID_access.mp3
                 |-- objectID_text.txt
