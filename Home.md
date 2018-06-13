@@ -2,7 +2,7 @@
  * [Development Setup](Development-Setup)
  * Files
    * [Import Specs](File-Specifications-for-Import)
-   * [Approaches](Approaches)
+   * [Approaches](File-Approaches)
  * [Glossary](Glossary)
  * [Metadata](Metadata)
  * [Roadmap](Roadmap)
