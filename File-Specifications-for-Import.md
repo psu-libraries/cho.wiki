@@ -41,18 +41,18 @@ Files for import into CHO should conform to the following specifications. Each b
         |-- tagmanifest-md5.txt
         |-- data/
             |-- objectID/
+                |-- objectID_00001_01_preservation.tif
+                |-- objectID_00001_01_preservation_redacted.tif
+                |-- objectID_00001_01_service.jp2
+                |-- objectID_00001_02_preservation.tif
+                |-- objectID_00001_02_service.jp2
+                |-- objectID_00002_01_preservation.tif
+                |-- objectID_00002_01_service.jp2
+                |-- objectID_00002_02_preservation.tif
+                |-- objectID_00002_02_service.jp2
                 |-- objectID_service.pdf
                 |-- objectID_text.txt
                 |-- objectID_thumb.jpg
-                |-- objectID_00001_01_preservation.tif
-                |-- objectID_00001_01_preservation_redacted.tif
-                |-- objectID_00001_02_preservation.tif
-                |-- objectID_00002_01_preservation.tif
-                |-- objectID_00002_02_preservation.tif
-                |-- objectID_00001_01_service.jp2
-                |-- objectID_00001_02_service.jp2
-                |-- objectID_00002_01_service.jp2
-                |-- objectID_00002_02_service.jp2
 </pre>
 
 ### Simple Work: Two-sided audio recording
@@ -93,16 +93,18 @@ Files for import into CHO should conform to the following specifications. Each b
                     |-- objectID_00001/
                         |-- objectID_00001_01_preservation.tif
                         |-- objectID_00001_01_preservation_redacted.tif
-                        |-- objectID_00001_02_preservation.tif
                         |-- objectID_00001_01_service.jp2
+                        |-- objectID_00001_01_thumb.jpg
+                        |-- objectID_00001_02_preservation.tif
                         |-- objectID_00001_02_service.jp2
-                        |-- objectID_00001_thumb.jpg
+                        |-- objectID_00001_02_thumb.jpg
                     |-- objectID_00002/
                         |-- objectID_00002_01_preservation.tif
-                        |-- objectID_00002_02_preservation.tif
                         |-- objectID_00002_01_service.jp2
+                        |-- objectID_00002_01_thumb.jpg
+                        |-- objectID_00002_02_preservation.tif
                         |-- objectID_00002_02_service.jp2
-                        |-- objectID_00002_thumb.jpg
+                        |-- objectID_00002_02_thumb.jpg
 </pre>
 
 ### Nested Work: Two-sided audio recording
@@ -121,14 +123,14 @@ Files for import into CHO should conform to the following specifications. Each b
                 |-- objectID_text.txt
                 |-- objectID_thumb.jpg
                 |-- objectID_00001/
+                    |-- objectID_00001_front.jpg
                     |-- objectID_00001_preservation.wav
                     |-- objectID_00001_service.flac
-                    |-- objectID_00001_front.jpg
-                    |-- objectID_00001_back.jpg
                 |-- objectID_00002/
+                    |-- objectID_00002_back.jpg
                     |-- objectID_00002_preservation.wav
                     |-- objectID_00002_service.flac
-                    |-- objectID_00002_front.jpg
+                    
 </pre>
 
 ## Example CSV for Import Showing Nested Works
@@ -144,7 +146,6 @@ Files for import into CHO should conform to the following specifications. Each b
 
 - This specification speaks to the import file structure only, files will be organized and stored differently natively in CHO. Persistence to permanent storage may also be organized differently (1.x feature).
 - Some examples are modeled as both simple and nested works. The main difference between simple and nested works is in the level of description. Additional metadata can be added to any nested work; if the curator would like to have more than an aggregate desription. nested works are needed.
-- The collection directory may or only include a thumbnail or may be omitted.
 
 ## Dev Notes
 
@@ -154,4 +155,3 @@ Files for import into CHO should conform to the following specifications. Each b
   - MD5 is okay to check fixity for file transfer, but not long-term storage. After ingest, all files should have an SHA-256 checksum generated and saved in the technical metadata for use in ongoing fixity processes. (1.x feature)
 - A staging directory is on Isilon, connected via SMB (mapped network drive, connect to server) to upload files. CHO will mount the same directory (NFS) to read the files for import. After a user has completed the import process in the CHO GUI, the files will be deleted from the staging directory.
 - If the universal viewer is capable of rendering the files, it should use `_service` files and generate downloadable derivatives on the fly for image-based work types (1.x feature). Audio and moving image work types will come pre-supplied with an access derivative for user download.
-- Ordering is a 1.x feature, until then, all works should be sorted by filename.
