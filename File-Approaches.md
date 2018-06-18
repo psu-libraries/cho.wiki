@@ -6,4 +6,5 @@
   * may include a thumbnail.
 * Descriptive, Administrative, Technical and Preservation metadata can be attached to any object (collection, work, fileset, file).
   * This includes access controls (rights).
+  * In practice, files should rarely, if ever, have descriptive metadata attached. (PCDM does not strictly allow descriptive metadata at the file-level.)
 
