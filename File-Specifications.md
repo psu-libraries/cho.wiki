@@ -1,18 +1,22 @@
 # Import
 
-Files for import into CHO should conform to the following specifications. Each batch of files `batchID_YYYY-MM-DD` being should be [bagged](https://en.wikipedia.org/wiki/BagIt) with the data directory including all content. These specs apply to all work types and work types do not have file format requirements. 
+Files for import into CHO should conform to the following specifications. Each batch of files `batchID_YYYY-MM-DD` should be [bagged](https://en.wikipedia.org/wiki/BagIt) and zipped. These specs apply to all work types and work types do not have file format requirements.
+
+Users will upload a CSV of metadata in the GUI to initiate the import. The CSV will include a relative path to a subdirectory of the data directory in the bag. While the typical user will be uploading all the works to the same collection, this process can be used to upload works to multiple collections because the CSV specifies to which collection each work in the bag belongs.
 
 ## File Suffixes
 
 - `_preservation` = preservation master
 - `_preservation_redacted` = redacted preservation master
 - `_service` = service master, access master
-- `_text` = plain text, transcription
+- `_text` = plain text version, transcription
 - `_access` = access derivative for user download
 - `_thumb` = display thumbnail
 - `_front` | `_back` = front or back image of physical media originally containing the object
 
 ## Example Directory and File Structures
+
+The following are examples of file names and directory structures for what's inside the bag. The bag will be a serialized zip file.
 
 ### Simple Work: One-sided photograph
 
@@ -89,24 +93,24 @@ Files for import into CHO should conform to the following specifications. Each b
         |-- tagmanifest-md5.txt
         |-- data/
             |-- objectID/
+                |-- objectID_00001/
+                    |-- objectID_00001_01_preservation.tif
+                    |-- objectID_00001_01_preservation_redacted.tif
+                    |-- objectID_00001_01_service.jp2
+                    |-- objectID_00001_01_thumb.jpg
+                    |-- objectID_00001_02_preservation.tif
+                    |-- objectID_00001_02_service.jp2
+                    |-- objectID_00001_02_thumb.jpg
+                |-- objectID_00002/
+                    |-- objectID_00002_01_preservation.tif
+                    |-- objectID_00002_01_service.jp2
+                    |-- objectID_00002_01_thumb.jpg
+                    |-- objectID_00002_02_preservation.tif
+                    |-- objectID_00002_02_service.jp2
+                    |-- objectID_00002_02_thumb.jpg
                 |-- objectID_service.pdf
                 |-- objectID_text.txt
                 |-- objectID_thumb.jpg
-                    |-- objectID_00001/
-                        |-- objectID_00001_01_preservation.tif
-                        |-- objectID_00001_01_preservation_redacted.tif
-                        |-- objectID_00001_01_service.jp2
-                        |-- objectID_00001_01_thumb.jpg
-                        |-- objectID_00001_02_preservation.tif
-                        |-- objectID_00001_02_service.jp2
-                        |-- objectID_00001_02_thumb.jpg
-                    |-- objectID_00002/
-                        |-- objectID_00002_01_preservation.tif
-                        |-- objectID_00002_01_service.jp2
-                        |-- objectID_00002_01_thumb.jpg
-                        |-- objectID_00002_02_preservation.tif
-                        |-- objectID_00002_02_service.jp2
-                        |-- objectID_00002_02_thumb.jpg
 </pre>
 
 ### Nested Work: Two-sided audio recording
@@ -120,10 +124,6 @@ Files for import into CHO should conform to the following specifications. Each b
         |-- tagmanifest-md5.txt
         |-- data/
             |-- objectID/
-                |-- objectID_service.flac
-                |-- objectID_access.mp3
-                |-- objectID_text.txt
-                |-- objectID_thumb.jpg
                 |-- objectID_00001/
                     |-- objectID_00001_front.jpg
                     |-- objectID_00001_preservation.wav
@@ -132,6 +132,10 @@ Files for import into CHO should conform to the following specifications. Each b
                     |-- objectID_00002_back.jpg
                     |-- objectID_00002_preservation.wav
                     |-- objectID_00002_service.flac
+                |-- objectID_service.flac
+                |-- objectID_access.mp3
+                |-- objectID_text.txt
+                |-- objectID_thumb.jpg
                     
 </pre>
 
