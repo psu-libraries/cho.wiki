@@ -7,7 +7,7 @@ Users will upload a CSV of metadata in the GUI to initiate the import. The CSV w
 ## File Suffixes
 
 - `_preservation` = preservation master
-- `_preservation_redacted` = redacted preservation master
+- `_preservation-redacted` = redacted preservation master
 - `_service` = service master, access master
 - `_text` = plain text version, transcription
 - `_access` = access derivative for user download
@@ -30,7 +30,7 @@ The following are examples of file names and directory structures for what's ins
         |-- data/
             |-- objectID/
                 |-- objectID_preservation.tif
-                |-- objectID_preservation_redacted.tif
+                |-- objectID_preservation-redacted.tif
                 |-- objectID_service.jp2
                 |-- objectID_text.txt
                 |-- objectID_thumb.jpg
@@ -48,7 +48,7 @@ The following are examples of file names and directory structures for what's ins
         |-- data/
             |-- objectID/
                 |-- objectID_00001_01_preservation.tif
-                |-- objectID_00001_01_preservation_redacted.tif
+                |-- objectID_00001_01_preservation-redacted.tif
                 |-- objectID_00001_01_service.jp2
                 |-- objectID_00001_02_preservation.tif
                 |-- objectID_00001_02_service.jp2
@@ -95,7 +95,7 @@ The following are examples of file names and directory structures for what's ins
             |-- objectID/
                 |-- objectID_00001/
                     |-- objectID_00001_01_preservation.tif
-                    |-- objectID_00001_01_preservation_redacted.tif
+                    |-- objectID_00001_01_preservation-redacted.tif
                     |-- objectID_00001_01_service.jp2
                     |-- objectID_00001_01_thumb.jpg
                     |-- objectID_00001_02_preservation.tif
