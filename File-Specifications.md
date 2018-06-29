@@ -1,6 +1,6 @@
 # Import
 
-Files for import into CHO should conform to the following specifications. Each batch of files `batchID_YYYY-MM-DD` should be [bagged](https://en.wikipedia.org/wiki/BagIt) and zipped. These specs apply to all work types and work types do not have file format requirements.
+Files for import into CHO should conform to the following specifications. Each batch of files `batchID_YYYY-MM-DD` should be [bagged](https://en.wikipedia.org/wiki/BagIt) and zipped (uncompressed). These specs apply to all work types and work types do not have file format requirements.
 
 Users will upload a CSV of metadata in the GUI to initiate the import. The CSV will include a relative path to a subdirectory of the data directory in the bag. While the typical user will be uploading all the works to the same collection, this process can be used to upload works to multiple collections because the CSV specifies to which collection each work in the bag belongs.
 
