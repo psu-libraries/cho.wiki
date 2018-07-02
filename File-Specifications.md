@@ -1,4 +1,6 @@
-# Import
+See also [File Approaches](File-Approaches) and [Works](Works).
+
+## Import
 
 Files for import into CHO should conform to the following specifications. Each batch of files `batchID_YYYY-MM-DD` should be [bagged](https://en.wikipedia.org/wiki/BagIt) and zipped (uncompressed). These specs apply to all work types and work types do not have file format requirements.
 
