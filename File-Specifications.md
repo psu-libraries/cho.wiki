@@ -2,9 +2,9 @@ See also [File Approaches](File-Approaches) and [Works](Works).
 
 ## Import
 
-Files for import into CHO should conform to the following specifications. Each batch of files `batchID_YYYY-MM-DD` should be [bagged](https://en.wikipedia.org/wiki/BagIt) and zipped (uncompressed). These specs apply to all work types and work types do not have file format requirements.
+Files for import into CHO should conform to the following specifications. Each batch of files `batchID_YYYY-MM-DD` should be [bagged](https://en.wikipedia.org/wiki/BagIt), zipped (uncompressed), and staged for import. These specs apply to all work types and work types do not have file format requirements.
 
-Users will upload a [CSV of metadata](#example-partial-csv-for-import-showing-nested-works) in the GUI to initiate the import. The CSV will include a relative path to a subdirectory of the data directory in the bag. While the typical user will be uploading all the works to the same collection, this process can be used to upload works to multiple collections because the CSV specifies to which collection each work in the bag belongs.
+Users will upload a CSV in the GUI to initiate the import. The CSV will include a relative path (relative to the staging directory) to a subdirectory of the data directory in the bag. While the typical user will be uploading all the works to the same collection, this process can be used to upload works to multiple collections because the CSV specifies to which collection each work in the bag belongs.
 
 ## File Suffixes
 
@@ -18,7 +18,7 @@ Users will upload a [CSV of metadata](#example-partial-csv-for-import-showing-ne
 
 ## Example Directory and File Structures
 
-The following are examples of file names and directory structures for what's inside the bag. The bag will be a serialized zip file.
+The following are examples of bags and CSVs for different kinds of works.
 
 ### Simple Work: One-sided photograph
 
@@ -37,6 +37,10 @@ The following are examples of file names and directory structures for what's ins
                 |-- workID_text.txt
                 |-- workID_thumb.jpg
 </pre>
+
+| **identifier** | **level** | **member_of_ids** | **path**                           | **work_type** | **title**       |
+|------------|-------|---------------|--------------------------------|-----------|-------------|
+| workID     | work  | collectionID  | batchID_YYYY-MM-DD/data/workID | still_image   | Simple Work |
 
 ### Simple Work: Folder of manuscript materials
 
@@ -63,6 +67,10 @@ The following are examples of file names and directory structures for what's ins
                 |-- workID_thumb.jpg
 </pre>
 
+| **identifier** | **level** | **member_of_ids** | **path**                           | **work_type** | **title**       |
+|------------|-------|---------------|--------------------------------|-----------|-------------|
+| workID     | work  | collectionID  | batchID_YYYY-MM-DD/data/workID | document   | Simple Work |
+
 ### Simple Work: Two-sided audio recording
 
 <pre>
@@ -83,6 +91,10 @@ The following are examples of file names and directory structures for what's ins
                 |-- workID_text.txt
                 |-- workID_thumb.jpg
 </pre>
+
+| **identifier** | **level** | **member_of_ids** | **path**                           | **work_type** | **title**       |
+|------------|-------|---------------|--------------------------------|-----------|-------------|
+| workID     | work  | collectionID  | batchID_YYYY-MM-DD/data/workID | audio   | Simple Work |
 
 ### Nested Work: Folder of manuscript materials
 
@@ -115,6 +127,12 @@ The following are examples of file names and directory structures for what's ins
                 |-- workID_thumb.jpg
 </pre>
 
+| **identifier** | **level**  | **member_of_ids**        | **path**                             | **work_type** | **title**     |
+|----------------|------------|--------------------------|--------------------------------------|---------------|---------------|
+| workID         | work       | collectionID             | batchID_YYYY-MM-DD/data/workID       | document      | Simple Work   |
+| workID_00001   | child_work | collectionID&#124;workID | batchID_YYYY-MM-DD/data/workID_00001 | document      | Nested Work 1 |
+| workID_00002   | child_work | collectionID&#124;workID | batchID_YYYY-MM-DD/data/workID_00002 | document      | Nested Work 2 |
+
 ### Nested Work: Two-sided audio recording
 
 <pre>
@@ -141,15 +159,11 @@ The following are examples of file names and directory structures for what's ins
                     
 </pre>
 
-## Example Partial CSV for Import Showing Nested Works
-
-| **identifier**                                         | **level**      | **member_of_ids**                                              | **path**                                                                       | **work_type** | **title**                          |
-|----------------------------------------------------|------------|------------------------------------------------------------|----------------------------------------------------------------------------|-----------|--------------------------------|
-| pstsc_01822_99bd77a5e9a492515d6f57cf77940f3e       | work       | pstsc_01822                                                | batchID_2018-06-28/data/pstsc_01822_99bd77a5e9a492515d6f57cf77940f3e       | generic   | Sample Simple Work             |
-| pstsc_01822_32c8aedb60e56da18178f3620443fc92       | work       | pstsc_01822                                                | batchID_2018-06-28/data/pstsc_01822_32c8aedb60e56da18178f3620443fc92       | document  | Sample Nested Work             |
-| pstsc_01822_32c8aedb60e56da18178f3620443fc92_00001 | child_work | pstsc_01822&#124;pstsc_01822_32c8aedb60e56da18178f3620443fc92 | batchID_2018-06-28/data/pstsc_01822_32c8aedb60e56da18178f3620443fc92_00001 | document  | Sample Nested Work, Sub Work 1 |
-| pstsc_01822_32c8aedb60e56da18178f3620443fc92_00002 | child_work | pstsc_01822&#124;pstsc_01822_32c8aedb60e56da18178f3620443fc92 | batchID_2018-06-28/data/pstsc_01822_32c8aedb60e56da18178f3620443fc92_00002 | document  | Sample Nested Work, Sub Work 2 |
-
+| **identifier** | **level**  | **member_of_ids**        | **path**                             | **work_type** | **title**     |
+|----------------|------------|--------------------------|--------------------------------------|---------------|---------------|
+| workID         | work       | collectionID             | batchID_YYYY-MM-DD/data/workID       | audio         | Simple Work   |
+| workID_00001   | child_work | collectionID&#124;workID | batchID_YYYY-MM-DD/data/workID_00001 | audio         | Nested Work 1 |
+| workID_00002   | child_work | collectionID&#124;workID | batchID_YYYY-MM-DD/data/workID_00002 | audio         | Nested Work 2 |
 
 ## Notes
 
