@@ -2,7 +2,7 @@
 
 Files for import into CHO should conform to the following specifications. Each batch of files `batchID_YYYY-MM-DD` should be [bagged](https://en.wikipedia.org/wiki/BagIt) and zipped (uncompressed). These specs apply to all work types and work types do not have file format requirements.
 
-Users will upload a CSV of metadata in the GUI to initiate the import. The CSV will include a relative path to a subdirectory of the data directory in the bag. While the typical user will be uploading all the works to the same collection, this process can be used to upload works to multiple collections because the CSV specifies to which collection each work in the bag belongs.
+Users will upload a [CSV of metadata](#example-partial-csv-for-import-showing-nested-works) in the GUI to initiate the import. The CSV will include a relative path to a subdirectory of the data directory in the bag. While the typical user will be uploading all the works to the same collection, this process can be used to upload works to multiple collections because the CSV specifies to which collection each work in the bag belongs.
 
 ## File Suffixes
 
@@ -28,12 +28,12 @@ The following are examples of file names and directory structures for what's ins
         |-- manifest-md5.txt
         |-- tagmanifest-md5.txt
         |-- data/
-            |-- objectID/
-                |-- objectID_preservation.tif
-                |-- objectID_preservation-redacted.tif
-                |-- objectID_service.jp2
-                |-- objectID_text.txt
-                |-- objectID_thumb.jpg
+            |-- workID/
+                |-- workID_preservation.tif
+                |-- workID_preservation-redacted.tif
+                |-- workID_service.jp2
+                |-- workID_text.txt
+                |-- workID_thumb.jpg
 </pre>
 
 ### Simple Work: Folder of manuscript materials
@@ -46,19 +46,19 @@ The following are examples of file names and directory structures for what's ins
         |-- manifest-md5.txt
         |-- tagmanifest-md5.txt
         |-- data/
-            |-- objectID/
-                |-- objectID_00001_01_preservation.tif
-                |-- objectID_00001_01_preservation-redacted.tif
-                |-- objectID_00001_01_service.jp2
-                |-- objectID_00001_02_preservation.tif
-                |-- objectID_00001_02_service.jp2
-                |-- objectID_00002_01_preservation.tif
-                |-- objectID_00002_01_service.jp2
-                |-- objectID_00002_02_preservation.tif
-                |-- objectID_00002_02_service.jp2
-                |-- objectID_service.pdf
-                |-- objectID_text.txt
-                |-- objectID_thumb.jpg
+            |-- workID/
+                |-- workID_00001_01_preservation.tif
+                |-- workID_00001_01_preservation-redacted.tif
+                |-- workID_00001_01_service.jp2
+                |-- workID_00001_02_preservation.tif
+                |-- workID_00001_02_service.jp2
+                |-- workID_00002_01_preservation.tif
+                |-- workID_00002_01_service.jp2
+                |-- workID_00002_02_preservation.tif
+                |-- workID_00002_02_service.jp2
+                |-- workID_service.pdf
+                |-- workID_text.txt
+                |-- workID_thumb.jpg
 </pre>
 
 ### Simple Work: Two-sided audio recording
@@ -71,15 +71,15 @@ The following are examples of file names and directory structures for what's ins
         |-- manifest-md5.txt
         |-- tagmanifest-md5.txt
         |-- data/
-            |-- objectID/
-                |-- objectID_00001_preservation.wav
-                |-- objectID_00001_front.jpg
-                |-- objectID_00002_preservation.wav
-                |-- objectID_00002_back.jpg
-                |-- objectID_service.flac
-                |-- objectID_access.mp3
-                |-- objectID_text.txt
-                |-- objectID_thumb.jpg
+            |-- workID/
+                |-- workID_00001_preservation.wav
+                |-- workID_00001_front.jpg
+                |-- workID_00002_preservation.wav
+                |-- workID_00002_back.jpg
+                |-- workID_service.flac
+                |-- workID_access.mp3
+                |-- workID_text.txt
+                |-- workID_thumb.jpg
 </pre>
 
 ### Nested Work: Folder of manuscript materials
@@ -92,25 +92,25 @@ The following are examples of file names and directory structures for what's ins
         |-- manifest-md5.txt
         |-- tagmanifest-md5.txt
         |-- data/
-            |-- objectID/
-                |-- objectID_00001/
-                    |-- objectID_00001_01_preservation.tif
-                    |-- objectID_00001_01_preservation-redacted.tif
-                    |-- objectID_00001_01_service.jp2
-                    |-- objectID_00001_01_thumb.jpg
-                    |-- objectID_00001_02_preservation.tif
-                    |-- objectID_00001_02_service.jp2
-                    |-- objectID_00001_02_thumb.jpg
-                |-- objectID_00002/
-                    |-- objectID_00002_01_preservation.tif
-                    |-- objectID_00002_01_service.jp2
-                    |-- objectID_00002_01_thumb.jpg
-                    |-- objectID_00002_02_preservation.tif
-                    |-- objectID_00002_02_service.jp2
-                    |-- objectID_00002_02_thumb.jpg
-                |-- objectID_service.pdf
-                |-- objectID_text.txt
-                |-- objectID_thumb.jpg
+            |-- workID/
+                |-- workID_00001/
+                    |-- workID_00001_01_preservation.tif
+                    |-- workID_00001_01_preservation-redacted.tif
+                    |-- workID_00001_01_service.jp2
+                    |-- workID_00001_01_thumb.jpg
+                    |-- workID_00001_02_preservation.tif
+                    |-- workID_00001_02_service.jp2
+                    |-- workID_00001_02_thumb.jpg
+                |-- workID_00002/
+                    |-- workID_00002_01_preservation.tif
+                    |-- workID_00002_01_service.jp2
+                    |-- workID_00002_01_thumb.jpg
+                    |-- workID_00002_02_preservation.tif
+                    |-- workID_00002_02_service.jp2
+                    |-- workID_00002_02_thumb.jpg
+                |-- workID_service.pdf
+                |-- workID_text.txt
+                |-- workID_thumb.jpg
 </pre>
 
 ### Nested Work: Two-sided audio recording
@@ -123,30 +123,31 @@ The following are examples of file names and directory structures for what's ins
         |-- manifest-md5.txt
         |-- tagmanifest-md5.txt
         |-- data/
-            |-- objectID/
-                |-- objectID_00001/
-                    |-- objectID_00001_front.jpg
-                    |-- objectID_00001_preservation.wav
-                    |-- objectID_00001_service.flac
-                |-- objectID_00002/
-                    |-- objectID_00002_back.jpg
-                    |-- objectID_00002_preservation.wav
-                    |-- objectID_00002_service.flac
-                |-- objectID_service.flac
-                |-- objectID_access.mp3
-                |-- objectID_text.txt
-                |-- objectID_thumb.jpg
+            |-- workID/
+                |-- workID_00001/
+                    |-- workID_00001_front.jpg
+                    |-- workID_00001_preservation.wav
+                    |-- workID_00001_service.flac
+                |-- workID_00002/
+                    |-- workID_00002_back.jpg
+                    |-- workID_00002_preservation.wav
+                    |-- workID_00002_service.flac
+                |-- workID_service.flac
+                |-- workID_access.mp3
+                |-- workID_text.txt
+                |-- workID_thumb.jpg
                     
 </pre>
 
-## Example CSV for Import Showing Nested Works
+## Example Partial CSV for Import Showing Nested Works
 
-| work_type | object_type  | member_of_collection_ids             | member_of_work_ids                           | identifier                                         | title                           |
-| --------- | ------------ | ------------------------------------ | -------------------------------------------- | -------------------------------------------------- | ------------------------------- |
-| generic   | simple       | 74b40138-e7c7-4fd7-badd-264fea1e8aac |                                              | pstsc_01822_99bd77a5e9a492515d6f57cf77940f3e       | Sample Work with File 1         |
-| document  | nested       | 74b40138-e7c7-4fd7-badd-264fea1e8aac |                                              | pstsc_01822_32c8aedb60e56da18178f3620443fc92       | Sample Nested Work              |
-| document  | nested_child | 74b40138-e7c7-4fd7-badd-264fea1e8aac | pstsc_01822_32c8aedb60e56da18178f3620443fc92 | pstsc_01822_32c8aedb60e56da18178f3620443fc92_00001 | Sample Nested Work, Sub Work 1 |
-| document  | nested_child | 74b40138-e7c7-4fd7-badd-264fea1e8aac | pstsc_01822_32c8aedb60e56da18178f3620443fc92 | pstsc_01822_32c8aedb60e56da18178f3620443fc92_00002 | Sample Nested Work, Sub Work 2 |
+| **identifier**                                         | **level**      | **member_of_ids**                                              | **path**                                                                       | **work_type** | **title**                          |
+|----------------------------------------------------|------------|------------------------------------------------------------|----------------------------------------------------------------------------|-----------|--------------------------------|
+| pstsc_01822_99bd77a5e9a492515d6f57cf77940f3e       | work       | pstsc_01822                                                | batchID_2018-06-28/data/pstsc_01822_99bd77a5e9a492515d6f57cf77940f3e       | generic   | Sample Simple Work             |
+| pstsc_01822_32c8aedb60e56da18178f3620443fc92       | work       | pstsc_01822                                                | batchID_2018-06-28/data/pstsc_01822_32c8aedb60e56da18178f3620443fc92       | document  | Sample Nested Work             |
+| pstsc_01822_32c8aedb60e56da18178f3620443fc92_00001 | child_work | pstsc_01822&#124;pstsc_01822_32c8aedb60e56da18178f3620443fc92 | batchID_2018-06-28/data/pstsc_01822_32c8aedb60e56da18178f3620443fc92_00001 | document  | Sample Nested Work, Sub Work 1 |
+| pstsc_01822_32c8aedb60e56da18178f3620443fc92_00002 | child_work | pstsc_01822&#124;pstsc_01822_32c8aedb60e56da18178f3620443fc92 | batchID_2018-06-28/data/pstsc_01822_32c8aedb60e56da18178f3620443fc92_00002 | document  | Sample Nested Work, Sub Work 2 |
+
 
 ## Notes
 
