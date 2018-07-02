@@ -7,6 +7,7 @@
     * apart from sufixes, all filenames should match within a fileset (objectID_incrementals), and
     * may include a thumbnail.
   * Filesets can only belong to collection (representative imagery, project documentation) and work objects.
+  * Filesets are derived from file and directory names.
   * Files can only belong to filesets.
 
 ## Characteristics of Works
