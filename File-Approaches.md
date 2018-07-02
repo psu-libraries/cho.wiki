@@ -8,3 +8,4 @@
   * Filesets can only belong to collection (representative imagery, project documentation) and work objects.
   * Filesets are derived from file and directory names.
   * Files can only belong to filesets.
+  * See also [Works](works).
