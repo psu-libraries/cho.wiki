@@ -2,9 +2,9 @@ See also [File Approaches](File-Approaches) and [Works](Works).
 
 ## Import
 
-Files for import into CHO should conform to the following specifications. Each batch of files `batchID_YYYY-MM-DD` should be [bagged](https://en.wikipedia.org/wiki/BagIt), zipped (uncompressed), and staged for import. These specs apply to all work types and work types do not have file format requirements.
+Files for import into CHO should conform to the following specifications. Each batch of files should be [bagged](https://en.wikipedia.org/wiki/BagIt), zipped (uncompressed), and staged for import. These specs apply to all work types and work types do not have file format requirements.
 
-Users will upload a CSV in the GUI to initiate the import. The CSV will include a relative path (relative to the staging directory) to a subdirectory of the data directory in the bag. While the typical user will be uploading all the works to the same collection, this process can be used to upload works to multiple collections because the CSV specifies to which collection each work in the bag belongs.
+Users will upload a CSV in the GUI to initiate the import. The CSV will includes the batchID which will be used to construct the path to the files for a given work (e.g. //CHO/choStaging/batchID/data/workID). While the typical user will be uploading all the works to the same collection, this process can be used to upload works to multiple collections because the CSV specifies to which collection each work in the bag belongs.
 
 ## File Suffixes
 
@@ -24,7 +24,7 @@ The following are examples of bags and CSVs for different kinds of works.
 
 <pre>
 |-- choStaging/
-    |-- batchID_YYYY-MM-DD/
+    |-- batchID/
         |-- bag-info.txt
         |-- bagit.txt
         |-- manifest-md5.txt
@@ -38,15 +38,15 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-| **identifier** | **level** | **member_of_ids** | **path**                           | **work_type** | **title**       |
-|------------|-------|---------------|--------------------------------|-----------|-------------|
-| workID     | work  | collectionID  | batchID_YYYY-MM-DD/data/workID | still_image   | Simple Work |
+| **identifier** | **member_of_ids** | **batchID** | **work_type** | **title**   |
+|----------------|-------------------|-------------|---------------|-------------|
+| workID         | collectionID      | batchID     | still_image   | Simple Work |
 
 ### Simple Work: Folder of manuscript materials
 
 <pre>
 |-- choStaging/
-    |-- batchID_YYYY-MM-DD/
+    |-- batchID/
         |-- bag-info.txt
         |-- bagit.txt
         |-- manifest-md5.txt
@@ -67,15 +67,15 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-| **identifier** | **level** | **member_of_ids** | **path**                           | **work_type** | **title**       |
-|------------|-------|---------------|--------------------------------|-----------|-------------|
-| workID     | work  | collectionID  | batchID_YYYY-MM-DD/data/workID | document   | Simple Work |
+| **identifier** | **member_of_ids** | **batchID** | **work_type** | **title**   |
+|----------------|-------------------|-------------|---------------|-------------|
+| workID         | collectionID      | batchID     | document      | Simple Work |
 
 ### Simple Work: Two-sided audio recording
 
 <pre>
 |-- choStaging/
-    |-- batchID_YYYY-MM-DD/
+    |-- batchID/
         |-- bag-info.txt
         |-- bagit.txt
         |-- manifest-md5.txt
@@ -92,15 +92,15 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-| **identifier** | **level** | **member_of_ids** | **path**                           | **work_type** | **title**       |
-|------------|-------|---------------|--------------------------------|-----------|-------------|
-| workID     | work  | collectionID  | batchID_YYYY-MM-DD/data/workID | audio   | Simple Work |
+| **identifier** | **member_of_ids** | **batchID** | **work_type** | **title**   |
+|----------------|-------------------|-------------|---------------|-------------|
+| workID         | collectionID      | batchID     | audio         | Simple Work |
 
 ### Nested Work: Folder of manuscript materials
 
 <pre>
 |-- choStaging/
-    |-- batchID_YYYY-MM-DD/
+    |-- batchID/
         |-- bag-info.txt
         |-- bagit.txt
         |-- manifest-md5.txt
@@ -127,17 +127,17 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-| **identifier** | **level**  | **member_of_ids**        | **path**                             | **work_type** | **title**     |
-|----------------|------------|--------------------------|--------------------------------------|---------------|---------------|
-| workID         | work       | collectionID             | batchID_YYYY-MM-DD/data/workID       | document      | Simple Work   |
-| workID_00001   | child_work | collectionID&#124;workID | batchID_YYYY-MM-DD/data/workID_00001 | document      | Nested Work 1 |
-| workID_00002   | child_work | collectionID&#124;workID | batchID_YYYY-MM-DD/data/workID_00002 | document      | Nested Work 2 |
+| **identifier** | **member_of_ids**        | **batchID** | **work_type** | **title**     |
+|----------------|--------------------------|-------------|---------------|---------------|
+| workID         | collectionID             | batchID     | document      | Simple Work   |
+| workID_00001   | collectionID&#124;workID | batchID     | document      | Nested Work 1 |
+| workID_00002   | collectionID&#124;workID | batchID     | document      | Nested Work 2 |
 
 ### Nested Work: Two-sided audio recording
 
 <pre>
 |-- choStaging/
-    |-- batchID_YYYY-MM-DD/
+    |-- batchID/
         |-- bag-info.txt
         |-- bagit.txt
         |-- manifest-md5.txt
@@ -159,11 +159,11 @@ The following are examples of bags and CSVs for different kinds of works.
                     
 </pre>
 
-| **identifier** | **level**  | **member_of_ids**        | **path**                             | **work_type** | **title**     |
-|----------------|------------|--------------------------|--------------------------------------|---------------|---------------|
-| workID         | work       | collectionID             | batchID_YYYY-MM-DD/data/workID       | audio         | Simple Work   |
-| workID_00001   | child_work | collectionID&#124;workID | batchID_YYYY-MM-DD/data/workID_00001 | audio         | Nested Work 1 |
-| workID_00002   | child_work | collectionID&#124;workID | batchID_YYYY-MM-DD/data/workID_00002 | audio         | Nested Work 2 |
+| **identifier** | **member_of_ids**        | **batchID** | **work_type** | **title**     |
+|----------------|--------------------------|-------------|---------------|---------------|
+| workID         | collectionID             | batchID     | audio         | Simple Work   |
+| workID_00001   | collectionID&#124;workID | batchID     | audio         | Nested Work 1 |
+| workID_00002   | collectionID&#124;workID | batchID     | audio         | Nested Work 2 |
 
 ## Notes
 
