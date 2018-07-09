@@ -7,7 +7,5 @@
   * [Collections](Collections)
   * [Works](Works)
   * [File Sets](File-Sets)
-  * Files
-    * [Approaches](File-Approaches)
-    * [Specs](File-Specifications)
+  * [Files](File-Specifications)
 * [Roadmap](Roadmap)
