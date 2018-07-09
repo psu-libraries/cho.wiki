@@ -20,7 +20,7 @@ Users will upload a CSV in the GUI to initiate the import. The CSV will includes
 
 The following are examples of bags and CSVs for different kinds of works.
 
-### Simple Work: One-sided photograph
+### Simple Work: One-sided photograph [MVP]
 
 <pre>
 |-- choStaging/
@@ -42,7 +42,7 @@ The following are examples of bags and CSVs for different kinds of works.
 |----------------|-------------------|-------------|---------------|-------------|
 | workID         | collectionID      | batchID     | still_image   | Simple Work |
 
-### Simple Work: Folder of manuscript materials
+### Simple Work: Folder of manuscript materials [MVP]
 
 <pre>
 |-- choStaging/
@@ -67,11 +67,13 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-| **identifier** | **member_of_ids** | **batchID** | **work_type** | **title**   |
-|----------------|-------------------|-------------|---------------|-------------|
-| workID         | collectionID      | batchID     | document      | Simple Work |
+| **identifier**    | **member_of_ids** | **batchID** | **work_type** | **title**   |
+|-------------------|-------------------|-------------|---------------|-------------|
+| workID            | collectionID      | batchID     | document      | Simple work 1 |
+| workID_00001_01   | collectionID      | batchID     | document      | Simple work 1, file set 1 |
+| workID_00001_02   | collectionID      | batchID     | document      | Simple work 1, file set 2 |
 
-### Simple Work: Two-sided audio recording
+### Simple Work: Two-sided audio recording [MVP]
 
 <pre>
 |-- choStaging/
@@ -94,9 +96,11 @@ The following are examples of bags and CSVs for different kinds of works.
 
 | **identifier** | **member_of_ids** | **batchID** | **work_type** | **title**   |
 |----------------|-------------------|-------------|---------------|-------------|
-| workID         | collectionID      | batchID     | audio         | Simple Work |
+| workID         | collectionID      | batchID     | audio         | Audio recording 1 |
+| workID_00001   | collectionID      | batchID     | document      | Audio recording 1, cassette 1, side 1 |
+| workID_00002   | collectionID      | batchID     | document      | Audio recording 1, cassette 1, side 2 |
 
-### Nested Work: Folder of manuscript materials
+### Nested Work: Folder of manuscript materials [1.x]
 
 <pre>
 |-- choStaging/
@@ -133,7 +137,7 @@ The following are examples of bags and CSVs for different kinds of works.
 | workID_00001   | collectionID&#124;workID | batchID     | document      | Nested Work 1 |
 | workID_00002   | collectionID&#124;workID | batchID     | document      | Nested Work 2 |
 
-### Nested Work: Two-sided audio recording
+### Nested Work: Two-sided audio recording [1.x]
 
 <pre>
 |-- choStaging/
