@@ -6,6 +6,7 @@
 * Objects
   * [Collections](Collections)
   * [Works](Works)
+  * [File Sets](File-Sets)
   * Files
     * [Approaches](File-Approaches)
     * [Specs](File-Specifications)
