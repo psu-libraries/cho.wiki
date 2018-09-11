@@ -39,6 +39,7 @@ And edit `config/database.yml`, replacing _YOUR_LOCAL_USERNAME_ with your local 
 information is not saved in git.
 
 Create the databases for dev and test:
+
     `createdb cho_dev`
     `createdb cho_test`
 
