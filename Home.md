@@ -1,5 +1,6 @@
+## Application
+
 [**Home**](https://github.com/psu-libraries/cho/wiki)
-* [Development Setup](Development-Setup)
 * [Glossary](Glossary)
 * [Identifiers](Identifiers)
 * [Metadata](Metadata)
@@ -9,3 +10,7 @@
   * [File Sets](File-Sets)
   * [Files](File-Specifications)
 * [Roadmap](Roadmap)
+
+## Technical Bits
+* [Development Setup](Development-Setup)
+* [Transactions](Transactions)
