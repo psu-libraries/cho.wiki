@@ -38,6 +38,10 @@ Ensure that postgres is installed and running, then:
 And edit `config/database.yml`, replacing _YOUR_LOCAL_USERNAME_ with your local user's login name -- this should be the output of the `whoami` command. Enter you password, if you are using one. Note: this
 information is not saved in git.
 
+Create the databases for dev and test:
+    `createdb cho_dev`
+    `createdb cho_test`
+
 Run migrations:
 
     rake db:drop db:create db:migrate
