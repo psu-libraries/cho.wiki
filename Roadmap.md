@@ -16,35 +16,43 @@
   - batch delete works
 
 - [**MVP 0.3 - Compound works, gallery view, advanced search** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
-  - Better file support
-    - batch import
-    - file names indexed
-    - file characterization and technical metadata
-    - indexing
-  - create nested works
-  - delete collections and their works
-  - LoC EFT support
-  - basic analytics
-  - Search within files, within collections, and across collections
+  - Batch import enhancement
+    - use BagIt bags
+    - dry run processes
+    - file characterization
+  - Implement filesets
+  - Implement dry-transactions for processing
   - Accessibility improvements
    ​
 - [**MVP 0.4 - Advanced file support, import and exports, OAI-PMH** [October 5, 2018]](https://github.com/psu-libraries/cho/milestone/10)
-  - Create structured nested works
-  - Support for large files, import and download
-  - Downloading works and files
-  - OAI-PMH
-  - export metadata for collections and works
+  - Import enhancements
+    - multiple works in a bag
+    - bag uploads via GUI
+    - Fileset metadata in CSV
+  - Search enhancements
+    - search files within works
+    - index filenames
+    - show relationships
+  - Data dictionary enhancements
+  - Deleting works and collections
+  - Editing filesets
+  - Extended Date Time Format Support
+  - Export collection metadata
+  - Barebones analytics
   ​
 - [**MVP 0.5 - Content playback support for simple works, Collection and work landing pages, Integration** [December 14, 2018]](https://github.com/psu-libraries/cho/milestone/11)
-  -  Display/play image/media files on simple works
+  - Download links for files
+  - Batch metadata updates
+  - OAI-PMH
+  - Display/play image/media files on simple works
   - Ask a Librarian
-  - Fuller analytics
   - Improved collection and work pages
   - Auto-suggest controlled vocabularies
    ​
 - [**MVP 0.6 - Visibility options, content playback support for compound works, home page** [March 15, 2019]](https://github.com/psu-libraries/cho/milestone/12)
   - Visibility options for files, works, and collections
   - Display/play images/media files on compound works
+  - Support for large files, import and download
   - Home page
 ​
 - [**MVP 0.7 - Workflows, meaningful URLs, administrative metadata** [May 24, 2019]](https://github.com/psu-libraries/cho/milestone/13)
@@ -54,6 +62,7 @@
   - Administrative metadata and files for collections and collections
   ​
 - **CHO 1.X**
+  - Create structured nested works
   - Curated collections (mixed provenance, like People's Contest)
   - ARK identifiers
   - JavaScript UI improvements
@@ -82,6 +91,7 @@
     - Sorting
     - Snippets
     - UI
+  - Fuller analytics
   - Application pages with basic CMS
   - Create new work types and sub work types in the GUI
   - Geographic discovery interface
