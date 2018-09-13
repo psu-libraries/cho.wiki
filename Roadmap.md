@@ -24,7 +24,7 @@
   - Implement dry-transactions for processing
   - Accessibility improvements
    ​
-- [**MVP 0.4 - Advanced file support, import and exports, OAI-PMH** [October 5, 2018]](https://github.com/psu-libraries/cho/milestone/10)
+- [**MVP 0.4 - Advanced file support, import and exports, OAI-PMH** [October 26, 2018]](https://github.com/psu-libraries/cho/milestone/10)
   - Import enhancements
     - multiple works in a bag
     - bag uploads via GUI
