@@ -1,6 +1,4 @@
 ## Application
-
-[**Home**](https://github.com/psu-libraries/cho/wiki)
 * [Glossary](Glossary)
 * [Identifiers](Identifiers)
 * [Metadata](Metadata)
