@@ -36,7 +36,7 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-| **identifier** | **member_of_collection_ids** | **batch_id** | **work_type** | **title**   |
+| **identifier** | **member_of_ids** | **batch_id** | **work_type** | **title**   |
 | -------------- | ----------------- | ------------ | ------------- | ----------- |
 | workID         | collectionID      | batchID      | still_image   | Simple Work |
 
@@ -65,7 +65,7 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-| **identifier**    | **member_of_collection_ids** | **batch_id** | **work_type** | **title**   |
+| **identifier**    | **member_of_ids** | **batch_id** | **work_type** | **title**   |
 |-------------------|-------------------|-------------|---------------|-------------|
 | workID            | collectionID      | batchID     | document      | Simple work 1 |
 | workID_00001_01   | collectionID      | batchID     | document      | Simple work 1, file set 1 |
@@ -92,7 +92,7 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-| **identifier** | **member_of_collection_ids** | **batch_id** | **work_type** | **title**   |
+| **identifier** | **member_of_ids** | **batch_id** | **work_type** | **title**   |
 |----------------|-------------------|-------------|---------------|-------------|
 | workID         | collectionID      | batchID     | audio         | Audio recording 1 |
 | workID_00001   | collectionID      | batchID     | document      | Audio recording 1, cassette 1, side 1 |
@@ -129,7 +129,7 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-| **identifier** | **member_of_collection_ids**        | **batch_id** | **work_type** | **title**     |
+| **identifier** | **member_of_ids**        | **batch_id** | **work_type** | **title**     |
 | -------------- | ------------------------ | ------------ | ------------- | ------------- |
 | workID         | collectionID             | batchID      | document      | Simple Work   |
 | workID_00001   | collectionID&#124;workID | batchID      | document      | Nested Work 1 |
@@ -161,7 +161,7 @@ The following are examples of bags and CSVs for different kinds of works.
                     
 </pre>
 
-| **identifier** | **member_of_collection_ids**        | **batch_id** | **work_type** | **title**     |
+| **identifier** | **member_of_ids**        | **batch_id** | **work_type** | **title**     |
 | -------------- | ------------------------ | ------------ | ------------- | ------------- |
 | workID         | collectionID             | batchID      | audio         | Simple Work   |
 | workID_00001   | collectionID&#124;workID | batchID      | audio         | Nested Work 1 |
