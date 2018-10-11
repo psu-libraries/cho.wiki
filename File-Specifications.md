@@ -68,8 +68,8 @@ The following are examples of bags and CSVs for different kinds of works.
 | **identifier**    | **member_of_ids** | **batch_id** | **work_type** | **title**   |
 |-------------------|-------------------|-------------|---------------|-------------|
 | workID            | collectionID      | batchID     | document      | Simple work 1 |
-| workID_00001_01   | collectionID      | batchID     | document      | Simple work 1, file set 1 |
-| workID_00001_02   | collectionID      | batchID     | document      | Simple work 1, file set 2 |
+| workID_00001_01   |                   |             |               | Simple work 1, file set 1 |
+| workID_00001_02   |                   |             |               | Simple work 1, file set 2 |
 
 ### Simple Work: Two-sided audio recording [MVP]
 
@@ -95,8 +95,8 @@ The following are examples of bags and CSVs for different kinds of works.
 | **identifier** | **member_of_ids** | **batch_id** | **work_type** | **title**   |
 |----------------|-------------------|-------------|---------------|-------------|
 | workID         | collectionID      | batchID     | audio         | Audio recording 1 |
-| workID_00001   | collectionID      | batchID     | document      | Audio recording 1, cassette 1, side 1 |
-| workID_00002   | collectionID      | batchID     | document      | Audio recording 1, cassette 1, side 2 |
+| workID_00001   |                   |             |               | Audio recording 1, cassette 1, side 1 |
+| workID_00002   |                   |             |               | Audio recording 1, cassette 1, side 2 |
 
 ### Nested Work: Folder of manuscript materials [1.x]
 
