@@ -5,4 +5,4 @@
 * Controlled vocabularies will pull from source on regular basis and cached in CHO for MVP. (1.0+ will use a triple store)
 * Locally controlled vocabularies will be controlled outside of CHO and managed via input guidelines for data entry and metadata quality control. (Terms already used in the same field for the same work type can be auto-suggested based on SOLR, but that is not-MVP.)
 * Batch loads of metadata are handled via CSV. These requirements are in-flux and best documented with the [file specifications](File-Specifications) as part of import.
-  * Fileset titles are derived from filenames if there is no supplied title in CSV or if there is no CSV (single preservation file upload via GUI). THere should always be a title when loaded via CSV, but needed to have a title for single-file uploads.
+  * Fileset titles are derived from filenames if there is no supplied title in CSV or if there is no CSV (GUI uploads). There should always be a title when loaded via CSV but needed to have a title for GUI uploads.
