@@ -14,5 +14,5 @@
 * [Release Process](Release-Process)
 * [Transactions](Transactions)
 
-## CHO News
- * [Presentations](Presentations)
+## Presentations, Posters, Etc.
+ * [Presentations](Presentations-and-Posters)
