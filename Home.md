@@ -14,5 +14,5 @@
 * [Release Process](Release-Process)
 * [Transactions](Transactions)
 
-## Presentations, Posters, Etc.
- * [Presentations](Presentations-and-Posters)
+## Presentations, Write-Ups, Etc.
+ * [Presentations and Posters](Presentations-and-Posters)
