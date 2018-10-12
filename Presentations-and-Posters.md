@@ -1,0 +1,1 @@
+* [Building a performant and accessible replacement for CONTENTdm using Valkyrie](https://docs.google.com/presentation/d/15WFofY_O6HcGWAnenFHw8al75suI_P25FXNL46PzngY/edit?usp=sharing) by Adam Wead at Samvera Connect 2018, Duke University.
