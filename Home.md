@@ -6,7 +6,7 @@
   * [Collections](Collections)
   * [Works](Works)
   * [File Sets](File-Sets)
-  * [Files](File-Specifications)
+  * [Files (Batch Import)](File-Specifications)
 * [Roadmap](Roadmap)
 
 ## Technical Bits
