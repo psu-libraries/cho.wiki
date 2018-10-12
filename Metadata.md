@@ -4,4 +4,4 @@
   * In MVP metadata is either editable (descriptive) or non-editable (administrative, technical, rights, etc.)
 * Controlled vocabularies will pull from source on regular basis and cached in CHO for MVP. (1.0+ will use a triple store)
 * Locally controlled vocabularies will be controlled outside of CHO and managed via input guidelines for data entry and metadata quality control. (Terms already used in the same field for the same work type can be auto-suggested based on SOLR, but that is not-MVP.)
-* Batch loads of metadata are handled via CSV. These requirements are in-flux and best documented with the [file specifications](File-Specifications) as part of import. 
+* Batch loads of metadata are handled via CSV. These requirements are in-flux and best documented with the [file specifications](File-Specifications) as part of import.
