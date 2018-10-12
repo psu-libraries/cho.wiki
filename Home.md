@@ -11,5 +11,5 @@
 
 ## Technical Bits
 * [Development Setup](Development-Setup)
-* [Release Process)[Release-Process]
+* [Release Process](Release-Process)
 * [Transactions](Transactions)
