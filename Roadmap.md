@@ -1,21 +1,23 @@
 # CHO Feature Roadmap
 
-- [**MVP 0.1  - Simple collections and works** [March 9, 2018]](https://github.com/psu-libraries/cho/milestone/6)
+- [**MVP 1  - Simple collections and works** [March 9, 2018]](https://github.com/psu-libraries/cho/milestone/6)
   - create archival and library collections
   - create simple works
   - work-types with metadata schema
   - basic data dictionary for all metadata
   - authentication with admin and public roles
   - basic catalog with search
-​
-- [**MVP 0.2 - Basic files and batch actions** [May 18, 2018]](https://github.com/psu-libraries/cho/milestone/7)
+  - [CHO v0.1.0 Release](https://github.com/psu-libraries/cho/releases/tag/v0.1.0)
+
+- [**MVP 2 - Basic files and batch actions** [May 18, 2018]](https://github.com/psu-libraries/cho/milestone/7)
   - delete works
   - attach and remove files
   - batch import works
   - batch metadata edit
   - batch delete works
+  - [CHO v0.2.0 Release](https://github.com/psu-libraries/cho/releases/tag/v0.2.0)
 
-- [**MVP 0.3 - Compound works, gallery view, advanced search** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
+- [**MVP 3 - Batch enhancements, filesets, and file processing** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
   - Batch import enhancement
     - use BagIt bags
     - dry run processes
@@ -23,8 +25,9 @@
   - Implement filesets
   - Implement dry-transactions for processing
   - Accessibility improvements
-   ​
-- [**MVP 0.4 - Advanced file support, import and exports, OAI-PMH** [October 26, 2018]](https://github.com/psu-libraries/cho/milestone/10)
+  - [CHO v0.3.0 Release](https://github.com/psu-libraries/cho/releases/tag/v0.3.0)
+
+- [**MVP 4 - Batch, search, and data dictionary enhancements; analytics** [October 26, 2018]](https://github.com/psu-libraries/cho/milestone/10)
   - Import enhancements
     - multiple works in a bag
     - bag uploads via GUI
@@ -39,29 +42,37 @@
   - Extended Date Time Format Support
   - Export collection metadata
   - Barebones analytics
-  ​
-- [**MVP 0.5 - Content playback support for simple works, Collection and work landing pages, Integration** [December 14, 2018]](https://github.com/psu-libraries/cho/milestone/11)
-  - Download links for files
+  - [CHO v0.4.0 Release](https://github.com/psu-libraries/cho/releases/tag/v0.4.0)
+
+- [**MVP 5 - Agents, thumbnails, and fileset landing pages** [January 11, 2019]](https://github.com/psu-libraries/cho/milestone/11)
   - Batch metadata updates
+  - Create agents (creators, contributors, publishers, etc.) via GUI and CSV (batch)
+  - MARC Relators for agents
+  - Linked data field type for controlled vocabularies
+  - Confirmation for deleting works and collections
+  - Thumbnails
+  - Fileset landing pages
+  - [CHO v0.5.0 Release](https://github.com/psu-libraries/cho/releases/tag/v0.5.0)
+
+- [**MVP 6 - Visibility options, content playback support for compound works, home page** [April 12, 2019]](https://github.com/psu-libraries/cho/milestone/12)
+  - Visibility options for files, works, and collections
+  - Display/play images/media files on compound works
+  - Support for large files, import and download
+  - Home page
   - OAI-PMH
   - Display/play image/media files on simple works
   - Ask a Librarian
   - Improved collection and work pages
   - Auto-suggest controlled vocabularies
-   ​
-- [**MVP 0.6 - Visibility options, content playback support for compound works, home page** [March 15, 2019]](https://github.com/psu-libraries/cho/milestone/12)
-  - Visibility options for files, works, and collections
-  - Display/play images/media files on compound works
-  - Support for large files, import and download
-  - Home page
-​
-- [**MVP 0.7 - Workflows, meaningful URLs, administrative metadata** [May 24, 2019]](https://github.com/psu-libraries/cho/milestone/13)
+  - Download links for files
+
+- [**MVP 7 - Workflows, meaningful URLs, administrative metadata** [June 21, 2019]](https://github.com/psu-libraries/cho/milestone/13)
   - gallery view for catalog
   - Mediated workflows
   - Semantic URLs
   - Administrative metadata and files for collections and collections
-  ​
-- **CHO 1.X**
+
+- [**1.x - Migration Ready**](https://github.com/psu-libraries/cho/milestone/5)
   - Create structured nested works
   - Curated collections (mixed provenance, like People's Contest)
   - ARK identifiers
@@ -111,8 +122,9 @@
     - Collection editor
     - PSU WebAccess general user
     - Public user
-    ​
-- **CHO 2.X**
+
+- **2.x**
+
   - Import metadata from library catalog and ArchivesSpace
   - Push links to library catalog and ArchivesSpace
   - Improved file processing
@@ -150,7 +162,7 @@
   - Use / re-use conditions / rights-statements UI improvements
   - Metadata editing improvements
 
-- **CHO 3.X**
+- **3.x**
   - Geo-referencing maps
   - Integration with 4Winds for library displays
   - Integration with Canvas for use in learning modules
