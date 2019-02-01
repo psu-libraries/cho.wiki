@@ -54,16 +54,25 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_00001_01_preservation.tif
                 |-- workID_00001_01_preservation-redacted.tif
                 |-- workID_00001_01_service.jp2
+                |-- workID_00001_01_text.txt
+                |-- workID_00001_01_thumb.jpg
                 |-- workID_00001_02_preservation.tif
                 |-- workID_00001_02_service.jp2
+                |-- workID_00001_02_text.txt
+                |-- workID_00001_02_thumb.jpg
                 |-- workID_00002_01_preservation.tif
                 |-- workID_00002_01_service.jp2
+                |-- workID_00002_01_text.txt
+                |-- workID_00002_01_thumb.jpg
                 |-- workID_00002_02_preservation.tif
                 |-- workID_00002_02_service.jp2
+                |-- workID_00002_02_text.txt
+                |-- workID_00002_02_thumb.jpg
                 |-- workID_service.pdf
                 |-- workID_text.txt
                 |-- workID_thumb.jpg
 </pre>
+
 
 | **alternate_ids** | **member_of_collection_ids** | **batch_id** | **work_type** | **title**   |
 |-------------------|-------------------|-------------|---------------|-------------|
