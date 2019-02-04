@@ -22,7 +22,8 @@ The following are examples of bags and CSVs for different kinds of works.
 
 &#43; Required for file set metadata.
 
-### Simple Work: One File Set (E.g. One-sided photograph) [MVP]
+### Simple Work: One File Set [MVP]
+#### E.g. One-Sided Photograph
 
 <pre>
 |-- ingest/
@@ -45,7 +46,8 @@ The following are examples of bags and CSVs for different kinds of works.
 | ----------------- | --------------------------- | ------------------------- | ------------------ | --------------------------------- |
 | batchID           | workID                      | Simple Work, One File Set | *Still_Image*      | collectionID                      |
 
-### Simple Work: Many File Sets (E.g. Folder of manuscript materials) [MVP]
+### Simple Work: Many File Sets, Documents [MVP]
+#### E.g. Folder of Manuscript Materials
 
 <pre>
 |-- ingest/
@@ -78,15 +80,14 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-
-
 | **batch_id**&#42; | **alternate_ids**&#42;&#43; | **title**&#42;&#43; | **work_type**&#42; | **member_of_collection_ids**&#42; |
 |-------------|-------------------|-------------|---------------|-------------------|
 | batchID     | workID            | Simple work 1 | Document     | collectionID      |
 |             | workID_00001_01   | Simple work 1, file set 1 |               |                   |
 |             | workID_00001_02   | Simple work 1, file set 2 |               |                   |
 
-### Simple Work: Two-sided audio recording [MVP]
+### Simple Work: Many File Sets, A/V [MVP]
+#### E.g. Multi-Sided Audio Recording, Joined for Access
 
 <pre>
 |-- choStaging/
