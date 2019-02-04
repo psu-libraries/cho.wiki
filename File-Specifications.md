@@ -18,11 +18,15 @@ Users will upload a CSV in the GUI to initiate the import. The CSV will includes
 
 The following are examples of bags and CSVs for different kinds of works.
 
-### Simple Work: One-sided photograph [MVP]
+&#42; Required for work metadata.
+
+&#43; Required for file set metadata.
+
+### Simple Work: One File Set (E.g. One-sided photograph) [MVP]
 
 <pre>
-|-- choStaging/
-    |-- batchID/
+|-- ingest/
+    |-- batchID.zip/
         |-- bag-info.txt
         |-- bagit.txt
         |-- manifest-md5.txt
@@ -36,15 +40,16 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-| **alternate_ids** | **member_of_collection_ids** | **batch_id** | **work_type** | **title**   |
-| ----------------- | ---------------------------- | ------------ | ------------- | ----------- |
-| workID            | collectionID                 | batchID      | still_image   | Simple Work |
 
-### Simple Work: Folder of manuscript materials [MVP]
+| **batch_id**&#42; | **alternate_ids**&#42;&#43; | **title**&#42;&#43;       | **work_type**&#42; | **member_of_collection_ids**&#42; |
+| ----------------- | --------------------------- | ------------------------- | ------------------ | --------------------------------- |
+| batchID           | workID                      | Simple Work, One File Set | *Still_Image*      | collectionID                      |
+
+### Simple Work: Many File Sets (E.g. Folder of manuscript materials) [MVP]
 
 <pre>
-|-- choStaging/
-    |-- batchID/
+|-- ingest/
+    |-- batchID.zip/
         |-- bag-info.txt
         |-- bagit.txt
         |-- manifest-md5.txt
@@ -56,29 +61,34 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_00001_01_service.jp2
                 |-- workID_00001_01_text.txt
                 |-- workID_00001_01_thumb.jpg
+                
                 |-- workID_00001_02_preservation.tif
                 |-- workID_00001_02_service.jp2
                 |-- workID_00001_02_text.txt
                 |-- workID_00001_02_thumb.jpg
+                
                 |-- workID_00002_01_preservation.tif
                 |-- workID_00002_01_service.jp2
                 |-- workID_00002_01_text.txt
                 |-- workID_00002_01_thumb.jpg
+                
                 |-- workID_00002_02_preservation.tif
                 |-- workID_00002_02_service.jp2
                 |-- workID_00002_02_text.txt
                 |-- workID_00002_02_thumb.jpg
+                
                 |-- workID_service.pdf
                 |-- workID_text.txt
                 |-- workID_thumb.jpg
 </pre>
 
 
-| **alternate_ids** | **member_of_collection_ids** | **batch_id** | **work_type** | **title**   |
-|-------------------|-------------------|-------------|---------------|-------------|
-| workID            | collectionID      | batchID     | document      | Simple work 1 |
-| workID_00001_01   |                   |             |               | Simple work 1, file set 1 |
-| workID_00001_02   |                   |             |               | Simple work 1, file set 2 |
+
+| **batch_id**&#42; | **alternate_ids**&#42;&#43; | **title**&#42;&#43; | **work_type**&#42; | **member_of_collection_ids**&#42; |
+|-------------|-------------------|-------------|---------------|-------------------|
+| batchID     | workID            | Simple work 1 | Document     | collectionID      |
+|             | workID_00001_01   | Simple work 1, file set 1 |               |                   |
+|             | workID_00001_02   | Simple work 1, file set 2 |               |                   |
 
 ### Simple Work: Two-sided audio recording [MVP]
 
@@ -101,12 +111,15 @@ The following are examples of bags and CSVs for different kinds of works.
                 |-- workID_thumb.jpg
 </pre>
 
-| **alternate_ids** | **member_of_collection_ids** | **batch_id** | **work_type** | **title**   |
-|----------------|-------------------|-------------|---------------|-------------|
-| workID         | collectionID      | batchID     | audio         | Audio recording 1 |
-| workID_00001   |                   |             |               | Audio recording 1, cassette 1, side 1 |
-| workID_00002   |                   |             |               | Audio recording 1, cassette 1, side 2 |
+| **batch_id**&#42; | **alternate_ids**&#42;&#43; | **title**&#42;&#43; | **work_type**&#42; | **member_of_collection_ids**&#42; |
+|-------------|----------------|-------------|---------------|-------------------|
+| batchID     | workID         | Audio recording 1 | Audio        | collectionID      |
+|             | workID_00001   | Audio recording 1, cassette 1, side 1 |               |                   |
+|             | workID_00002   | Audio recording 1, cassette 1, side 2 |               |                   |
 
+<hr>
+
+### NESTED WORKS ARE NOT PART OF MVP AND THE SPECS BELOW MAY NOT HAVE BEEN UPDATED SINCE INITIAL DRAFTING, WILL NEED UPDATING BEFORE 1.X SPRINTING
 ### Nested Work: Folder of manuscript materials [1.x]
 
 <pre>
@@ -140,9 +153,9 @@ The following are examples of bags and CSVs for different kinds of works.
 
 | **alternate_ids** | **member_of_collection_ids** | **batch_id** | **work_type** | **title**     |
 | ----------------- | ---------------------------- | ------------ | ------------- | ------------- |
-| workID            | collectionID                 | batchID      | document      | Simple Work   |
-| workID_00001      | collectionID&#124;workID     | batchID      | document      | Nested Work 1 |
-| workID_00002      | collectionID&#124;workID     | batchID      | document      | Nested Work 2 |
+| workID            | collectionID                 | batchID      | Document      | Simple Work   |
+| workID_00001      | collectionID&#124;workID     | batchID      | Document      | Nested Work 1 |
+| workID_00002      | collectionID&#124;workID     | batchID      | Document      | Nested Work 2 |
 
 ### Nested Work: Two-sided audio recording [1.x]
 
@@ -172,9 +185,9 @@ The following are examples of bags and CSVs for different kinds of works.
 
 | **alternate_ids** | **member_of_collection_ids** | **batch_id** | **work_type** | **title**     |
 | ----------------- | ---------------------------- | ------------ | ------------- | ------------- |
-| workID            | collectionID                 | batchID      | audio         | Simple Work   |
-| workID_00001      | collectionID&#124;workID     | batchID      | audio         | Nested Work 1 |
-| workID_00002      | collectionID&#124;workID     | batchID      | audio         | Nested Work 2 |
+| workID            | collectionID                 | batchID      | Audio         | Simple Work   |
+| workID_00001      | collectionID&#124;workID     | batchID      | Audio         | Nested Work 1 |
+| workID_00002      | collectionID&#124;workID     | batchID      | Audio         | Nested Work 2 |
 
 ## Notes
 
