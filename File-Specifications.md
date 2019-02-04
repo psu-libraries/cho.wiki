@@ -33,7 +33,7 @@ The following are examples of bags and CSVs for different kinds of works.
         |-- manifest-md5.txt
         |-- tagmanifest-md5.txt
         |-- data/
-            |-- workID/
+            |-- batchID/
                 |-- workID_preservation.tif
                 |-- workID_preservation-redacted.tif
                 |-- workID_service.jp2
@@ -57,7 +57,7 @@ The following are examples of bags and CSVs for different kinds of works.
         |-- manifest-md5.txt
         |-- tagmanifest-md5.txt
         |-- data/
-            |-- workID/
+            |-- batchID/
                 |-- workID_00001_01_preservation.tif
                 |-- workID_00001_01_preservation-redacted.tif
                 |-- workID_00001_01_service.jp2
@@ -97,7 +97,7 @@ The following are examples of bags and CSVs for different kinds of works.
         |-- manifest-md5.txt
         |-- tagmanifest-md5.txt
         |-- data/
-            |-- workID/
+            |-- batchID/
                 |-- workID_00001_preservation.wav
                 |-- workID_00001_front.jpg
                 |-- workID_00002_preservation.wav
@@ -127,7 +127,7 @@ The following are examples of bags and CSVs for different kinds of works.
         |-- manifest-md5.txt
         |-- tagmanifest-md5.txt
         |-- data/
-            |-- workID/
+            |-- batchID/
                 |-- workID_00001/
                     |-- workID_00001_01_preservation.tif
                     |-- workID_00001_01_preservation-redacted.tif
@@ -164,7 +164,7 @@ The following are examples of bags and CSVs for different kinds of works.
         |-- manifest-md5.txt
         |-- tagmanifest-md5.txt
         |-- data/
-            |-- workID/
+            |-- batchID/
                 |-- workID_00001/
                     |-- workID_00001_front.jpg
                     |-- workID_00001_preservation.wav
