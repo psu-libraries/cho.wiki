@@ -90,7 +90,7 @@ The following are examples of bags and CSVs for different kinds of works.
 #### E.g. Multi-Sided Audio Recording, Joined for Access
 
 <pre>
-|-- choStaging/
+|-- ingest/
     |-- batchID/
         |-- bag-info.txt
         |-- bagit.txt
