@@ -8,9 +8,9 @@ Users will upload a CSV in the GUI to initiate the import. The CSV will includes
 
 - `_preservation` = preservation master
 - `_preservation-redacted` = redacted preservation master
-- `_service` = service master, access master
+- `_service` = service master
 - `_text` = plain text version, transcription
-- `_access` = access derivative for user download
+- `_access` = access derivative,  for user download
 - `_thumb` = display thumbnail
 - `_front` | `_back` = front or back image of physical media originally containing the object
 
