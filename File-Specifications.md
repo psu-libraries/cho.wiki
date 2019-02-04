@@ -44,7 +44,7 @@ The following are examples of bags and CSVs for different kinds of works.
 
 | **batch_id**&#42; | **alternate_ids**&#42;&#43; | **title**&#42;&#43;       | **work_type**&#42; | **member_of_collection_ids**&#42; |
 | ----------------- | --------------------------- | ------------------------- | ------------------ | --------------------------------- |
-| batchID           | workID                      | Simple Work, One File Set | *Still_Image*      | collectionID                      |
+| batchID           | workID                      | Simple Work, One File Set | Still_Image      | collectionID                      |
 
 ### Simple Work: Many File Sets, Documents [MVP]
 #### E.g. Folder of Manuscript Materials
