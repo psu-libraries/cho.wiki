@@ -57,9 +57,8 @@
 - [**MVP 6 - Visibility options, content playback support for compound works, home page** [April 12, 2019]](https://github.com/psu-libraries/cho/milestone/12)
   - Visibility options for files, works, and collections
   - Display/play images/media files on compound works
-  - Support for large files, import and download
   - Home page
-  - OAI-PMH
+  - ARK identifiers
   - Display/play image/media files on simple works
   - Ask a Librarian
   - Improved collection and work pages
@@ -75,8 +74,9 @@
 - [**1.x - Migration Ready**](https://github.com/psu-libraries/cho/milestone/5)
   - Create structured nested works
   - Curated collections (mixed provenance, like People's Contest)
-  - ARK identifiers
+  - Support for large files, import and download
   - JavaScript UI improvements
+  - OAI-PMH
   - IIIF universal viewer
     - Transcripts
     - Image API
