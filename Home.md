@@ -2,6 +2,7 @@
 * [Glossary](Glossary)
 * [Identifiers](Identifiers)
 * [Metadata](Metadata)
+  * [Agents](Agents)
 * Objects
   * [Collections](Collections)
   * [Works](Works)
