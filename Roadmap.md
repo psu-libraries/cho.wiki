@@ -130,6 +130,7 @@
     - Extracted text files are names according to file specs
     - Preservation-redacted used over preservation if present in file set for derivatives, including       text extraction
     - Checksums and mime type derivation 
+   
 - [**1.x - Migration Ready**](https://github.com/psu-libraries/cho/milestone/5)
   - gallery view for catalog
   - Mediated workflows
