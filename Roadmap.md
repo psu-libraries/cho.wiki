@@ -17,12 +17,12 @@
   - batch delete works
   - [CHO v0.2.0 Release](https://github.com/psu-libraries/cho/releases/tag/v0.2.0)
 
-- [**MVP 3 - Batch enhancements, filesets, and file processing** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
+- [**MVP 3 - Batch enhancements, file sets, and file processing** [July 27, 2018]](https://github.com/psu-libraries/cho/milestone/8)
   - Batch import enhancement
     - use BagIt bags
     - dry run processes
     - file characterization
-  - Implement filesets
+  - Implement file sets
   - Implement dry-transactions for processing
   - Accessibility improvements
   - [CHO v0.3.0 Release](https://github.com/psu-libraries/cho/releases/tag/v0.3.0)
@@ -31,47 +31,108 @@
   - Import enhancements
     - multiple works in a bag
     - bag uploads via GUI
-    - Fileset metadata in CSV
+    - file set metadata in CSV
   - Search enhancements
     - search files within works
     - index filenames
     - show relationships
   - Data dictionary enhancements
   - Deleting works and collections
-  - Editing filesets
+  - Editing file sets
   - Extended Date Time Format Support
   - Export collection metadata
   - Barebones analytics
   - [CHO v0.4.0 Release](https://github.com/psu-libraries/cho/releases/tag/v0.4.0)
 
-- [**MVP 5 - Agents, thumbnails, and fileset landing pages** [January 11, 2019]](https://github.com/psu-libraries/cho/milestone/11)
+- [**MVP 5 - Agents, thumbnails, and file set landing pages** [January 11, 2019]](https://github.com/psu-libraries/cho/milestone/11)
   - Batch metadata updates
   - Create agents (creators, contributors, publishers, etc.) via GUI and CSV (batch)
   - MARC Relators for agents
   - Linked data field type for controlled vocabularies
   - Confirmation for deleting works and collections
   - Thumbnails
-  - Fileset landing pages
+  - file set landing pages
   - [CHO v0.5.0 Release](https://github.com/psu-libraries/cho/releases/tag/v0.5.0)
 
-- [**MVP 6 - Visibility options, content playback support for compound works, home page** [April 12, 2019]](https://github.com/psu-libraries/cho/milestone/12)
-  - Visibility options for files, works, and collections
-  - Display/play images/media files on compound works
-  - Home page
-  - ARK identifiers
-  - Display/play image/media files on simple works
-  - Ask a Librarian
-  - Improved collection and work pages
-  - Auto-suggest controlled vocabularies
-  - Download links for files
+- [**MVP 6 - Building out the UI, Improving Batch, and Administration** [April 12, 2019]](https://github.com/psu-libraries/cho/milestone/12)
+  - Finish work on
+    - Creator roles
+    - Edit forms for file sets (including delete option)
+    - Samba share for staging imports
+  - Bug fixes
+    - Deleting collections doesn’t make system unsearchable
+    - Multiple works in a bag won’t blow up import
+    - Cleanup bags after import errors
+    - Fix routing error when editing collection metadata
+  - IIIF Manifests
+  - Pages and Accessibility
+    - Styling improvements to headers, links, and labels
+    - Home page
+    - Improved accessibility on error pages
+    - Collecting landing page enhancements
+    - Work landing page enhancements, including download links for representative file
+    - File set landing page enhancements, including download links for all files
+  - Batch improvements
+    - Validate agents
+    - Update file set metadata
+    - Improve roundtrip-ability
+  - Metadata changes
+    - Edit form improvements
+      - Expanded controlled vocabularies
+      - Repeating fields
+    - All metadata stored as UTF-8
+    - Implement all data dictionary properties (required to save, required to publish, index type, order_index)
+  - Administration
+    - New work type for books
+    - Ordering of works, file sets, and files
+    - Workflow for publishing collections
+    - Persistent URLs for works (ARKs)
+    - Public user roles
+      - PSU users
+      - General public
 
-- [**MVP 7 - Workflows, meaningful URLs, administrative metadata** [June 21, 2019]](https://github.com/psu-libraries/cho/milestone/13)
+- [**MVP 7 - User Roles, Discovery Improvements, and File Processing** [June 21, 2019]](https://github.com/psu-libraries/cho/milestone/13)
+  - Pages / UI
+    - About page
+    - Nav menus for:
+      - Public users
+      - Application users
+  - Administration
+    - Visual Resource work type
+    - Application user roles for
+      - Repository manager
+      - Metadata manager
+      - Collection manager
+      - Metadata editor
+      - Submitter
+    - Persistent URLs for collections (ARKs)
+    - Visibility settings for works and collections
+    - Collection-level administrative metadata and files
+    - Backup and recovery strategy
+  - Metadata
+    - Manage local controlled vocabularies
+    - Brief metadata displays
+    - Improved dropdown for controlled vocabularies on metadata edit forms
+    - Improved work type schemas
+    - Model non-descriptive metadata
+  - Batch import improvements
+    - Invalidate duplicate identifiers
+    - Warnings for missing preservation files
+    - Use data dictionary labels or display names as case-insensitive CSV headers (presently just labels)
+  - Discovery
+    - Configure Blacklight basic search
+    - Improved date indexing and display
+    - All works within a collection are listed, even those using an alternate identifier that is mapped
+  - File Processing (Transactions)
+    - FITS characterization when adding files to existing file set
+    - Use FITS instead of TIKA directly for text extraction
+    - Tracking failed transactions
+    - Extracted text files are names according to file specs
+    - Preservation-redacted used over preservation if present in file set for derivatives, including       text extraction
+    - Checksums and mime type derivation 
+- [**1.x - Migration Ready**](https://github.com/psu-libraries/cho/milestone/5)
   - gallery view for catalog
   - Mediated workflows
-  - Semantic URLs
-  - Administrative metadata and files for collections and collections
-
-- [**1.x - Migration Ready**](https://github.com/psu-libraries/cho/milestone/5)
   - Create structured nested works
   - Curated collections (mixed provenance, like People's Contest)
   - Support for large files, import and download
