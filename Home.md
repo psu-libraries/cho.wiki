@@ -1,5 +1,5 @@
 ## Application
-* [Glossary](Glossary)
+* [Batch Management](Batch)
 * [Identifiers](Identifiers)
 * [Metadata](Metadata)
   * [Agents](Agents)
@@ -9,6 +9,7 @@
   * [File Sets](File-Sets)
   * [Files (File Specifications for Batch Import)](File-Specifications)
 * [Roadmap](Roadmap)
+* [Glossary](Glossary)
 
 ## Technical Bits
 * [Development Setup](Development-Setup)
