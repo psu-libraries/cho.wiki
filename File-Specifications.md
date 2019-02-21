@@ -1,7 +1,8 @@
-File specifications are an extension of [local digital object guidelines](https://git.psu.edu/digipres/documentation/blob/master/digitalObjectGuidelines/guidelines.md). See [Batch Management](Batch) wiki page for additional documenation on batch loading into CHO.
+- These file specifications are an extension of Penn State's [local digital object guidelines](https://git.psu.edu/digipres/documentation/blob/master/digitalObjectGuidelines/guidelines.md).
+- These file specifications apply to [batches](Batch) only. CHO will [store files](https://github.com/psu-libraries/cho/issues/690) in a different layout. CHO will organize files differently in [preservation storage](https://github.com/psu-libraries/cho/issues/793)(1.x feature).
+- See [dev notes](#dev-notes).
 
 ## File Classes / Suffixes
-
 - `_preservation` = preservation master
 - `_preservation-redacted` = redacted preservation master
 - `_service` = service master
@@ -26,9 +27,17 @@ There are two types of file sets: normal and representative.
 - *Requires a `_access` file to be present*
 - Distinguished from other file sets *with NO incremental segments*
 
-## Example Directory and File Structures
+### Simple Work or Nested Work?
+Some examples are modeled as both simple and nested works. The main difference between simple and nested works is in the level of description. Nested works can have fuller and richer metadata. 
 
-The following are examples of bags and CSVs for different kinds of works.
+Simple works can have multiple file sets, each with its own metadata. But, file sets cannot nest, so their descriptions are flat. Complex, hiearchical metadata requires nested works.
+
+- Simple works contain all their file sets in one directory. 
+- Nested works contain two or more sub-directories, which include file sets.[SUBJECT TO CHANGE]
+
+## Example Batch File Structures
+
+The following are examples of zipped bags and CSVs of metadata for different kinds of works. 
 
 &#42; Required for work metadata.
 
@@ -198,13 +207,7 @@ The following are examples of bags and CSVs for different kinds of works.
 | workID_00001      | collectionID&#124;workID     | batchID      | Audio         | Nested Work 1 |
 | workID_00002      | collectionID&#124;workID     | batchID      | Audio         | Nested Work 2 |
 
-## Notes
-
-- This specification speaks to the import file structure only, files will be organized and stored differently natively in CHO. Persistence to permanent storage may also be organized differently (1.x feature).
-- Some examples are modeled as both simple and nested works. The main difference between simple and nested works is in the level of description. Additional metadata can be added to any nested work; if the curator would like to have more than an aggregate desription. nested works are needed.
-
 ## Dev Notes
-
 - `_service` and `_thumb` files are included here for reference. In MVP, they will always be pre-supplied and never generated. In CHO 1.x, they will be generated *if not present* during import. (If present during import, use supplied files and do not generate.)
   - When generating `_service` files, always use `_redacted`, if present.
 - The checksum provided in manifest-md5.txt should be used confirm fixity once the files are imported to CHO and saved in the technical metadata.
