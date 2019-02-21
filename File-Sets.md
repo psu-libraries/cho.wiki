@@ -1,3 +1,17 @@
+A [file set](File-Specifications#file-sets) is a group of files that represent the same things. For example, a TIFF, JP2, JPG, PDF, TXT, and Thumbnail JPG of the same scanned document all comprise one file set. Most works include many file sets.
+
+There are two types of file sets: normal and representative.
+
+**Normal File Set**
+- Represents one component of a work (e.g. one page of a book)
+- *Requires a `_preservation` or `_service` file to be present*
+- Distinguished from other file sets *with incremental segments* appended to the local identifier
+
+**Representative File Set**
+- Represents an entire work (e.g. a book)
+- *Requires a `_access` file to be present*
+- Distinguished from other file sets *with NO incremental segments*
+
 * A file set should:
   * include only one preservation file (though preservation_redacted may be included),
   * apart from sufixes, all filenames should match within a file set (workID_incrementals), and
