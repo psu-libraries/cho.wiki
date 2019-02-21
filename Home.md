@@ -7,7 +7,7 @@
   * [Collections](Collections)
   * [Works](Works)
   * [File Sets](File-Sets)
-  * [Files (File Specifications for Batch Import)](File-Specifications)
+  * [Files (Specs)](File-Specifications)
 * [Roadmap](Roadmap)
 * [Glossary](Glossary)
 
