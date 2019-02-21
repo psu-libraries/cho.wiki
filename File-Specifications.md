@@ -1,5 +1,5 @@
 - These file specifications are an extension of Penn State's [local digital object guidelines](https://git.psu.edu/digipres/documentation/blob/master/digitalObjectGuidelines/guidelines.md).
-- These file specifications apply to [batches](Batch) only. CHO will [store files](https://github.com/psu-libraries/cho/issues/690) in a different layout. CHO will organize files differently in [preservation storage](https://github.com/psu-libraries/cho/issues/793)(1.x feature).
+- These file specifications apply to [batches](Batch) only. CHO will [store files](https://github.com/psu-libraries/cho/issues/690) in a different layout. CHO will organize files differently in [preservation storage](https://github.com/psu-libraries/cho/issues/793) (1.x feature).
 
 ## File Classes / Suffixes
 - `_preservation` = preservation master
