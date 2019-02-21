@@ -1,4 +1,4 @@
-File specicifications are an extension of [local digital object guidelines](https://git.psu.edu/digipres/documentation/blob/master/digitalObjectGuidelines/guidelines.md). See [Batch Management](Batch) wiki page for additional documenation on batch loading into CHO.
+File specifications are an extension of [local digital object guidelines](https://git.psu.edu/digipres/documentation/blob/master/digitalObjectGuidelines/guidelines.md). See [Batch Management](Batch) wiki page for additional documenation on batch loading into CHO.
 
 ## File Classes / Suffixes
 
