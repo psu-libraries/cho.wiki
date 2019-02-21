@@ -13,6 +13,7 @@ Users will upload a CSV in the GUI to initiate the import. The CSV will includes
 - `_access` = access derivative,  for user download
 - `_thumb` = display thumbnail
 - `_front` | `_back` = front or back image of physical media originally containing the object
+- `_admin` = administrative file
 
 ## File Sets
 A [file set](https://github.com/psu-libraries/cho/wiki/File-Sets) is a group of files that represent the same things. For example, a TIFF, JP2, JPG, PDF, TXT, and Thumbnail JPG of the same scanned document all comprise one file set. Most works include many file sets.
