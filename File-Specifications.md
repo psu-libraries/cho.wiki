@@ -7,14 +7,27 @@ Users will upload a CSV in the GUI to initiate the import. The CSV will includes
 ## File Classes / Suffixes
 
 - `_preservation` = preservation master
-  - **All file sets, other than representative file sets, require a preservation file**
 - `_preservation-redacted` = redacted preservation master
 - `_service` = service master
 - `_text` = plain text version, transcription
 - `_access` = access derivative,  for user download
-  - **All representative file sets require an access file**
 - `_thumb` = display thumbnail
 - `_front` | `_back` = front or back image of physical media originally containing the object
+
+## File Sets
+A [file set](https://github.com/psu-libraries/cho/wiki/File-Sets) is a group of files that represent the same things. For example, a TIFF, JP2, JPG, PDF, TXT, and Thumbnail JPG of the same scanned document all comprise one file set. Most works include many file sets.
+
+There are two types of file sets: normal and representative.
+
+**Normal File Set**
+- Represents one component of a work (e.g. one page of a book)
+- *Requires a `_preservation` or `_service` file to be present*
+- Distinguished from other file sets *with incremental segments* appended to the local identifier
+
+**Representative File Set**
+- Represents an entire work (e.g. a book)
+- *Requires a `_access` file to be present*
+- Distinguished from other file sets *with NO incremental segments*
 
 ## Example Directory and File Structures
 
