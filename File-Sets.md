@@ -12,6 +12,7 @@ There are two types of file sets: normal and representative.
 - *Requires a `_access` file to be present*
 - Distinguished from other file sets *with NO incremental segments*
 
+## Notes
 * A file set should:
   * include only one preservation file (though preservation_redacted may be included),
   * apart from sufixes, all filenames should match within a file set (workID_incrementals), and
