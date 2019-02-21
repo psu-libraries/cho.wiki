@@ -4,13 +4,15 @@ Files for import into CHO should conform to the following specifications. Each b
 
 Users will upload a CSV in the GUI to initiate the import. The CSV will includes the batchID which will be used to construct the path to the files for a given work (e.g. //CHO/choStaging/batchID/data/workID). While the typical user will be uploading all the works to the same collection, this process can be used to upload works to multiple collections because the CSV specifies to which collection each work in the bag belongs.
 
-## File Suffixes
+## File Classes / Suffixes
 
 - `_preservation` = preservation master
+  - **All file sets, other than representative file sets, require a preservation file**
 - `_preservation-redacted` = redacted preservation master
 - `_service` = service master
 - `_text` = plain text version, transcription
 - `_access` = access derivative,  for user download
+  - **All representative file sets require an access file**
 - `_thumb` = display thumbnail
 - `_front` | `_back` = front or back image of physical media originally containing the object
 
