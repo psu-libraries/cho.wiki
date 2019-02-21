@@ -37,4 +37,4 @@ Identifiers are closely related to [digital object guidelines](https://git.psu.e
   * Unique opaque identifier automatically minted by CHO for every work.
   * International standard for persistent, opaque URIs. Similar to DOIs and can be resolved using n2t.net.
 * batchID
-  * batchID is a unique identifier for particular set of content being loaded into CHO. Typically, a batch will contain content from a single collection, but this required; a batch may contain works from multiple collections. A batch id includes some sort of string or combination of strings and must end with a YYYY-MM-DD date. E.g. `pst_01131_2018-07-25` or `johnsonLB_2018-07-25`.
+  * batchID is a unique identifier for particular set of content being loaded into CHO. Typically, a batch will contain content from a single collection, but this is not required; a batch may contain works from multiple collections. A batch id includes some sort of string or combination of strings and should end with a YYYY-MM-DD date. E.g. `pst_01131_2018-07-25` or `johnsonLB_2018-07-25`.
