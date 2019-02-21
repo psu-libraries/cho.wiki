@@ -1,6 +1,5 @@
 - These file specifications are an extension of Penn State's [local digital object guidelines](https://git.psu.edu/digipres/documentation/blob/master/digitalObjectGuidelines/guidelines.md).
 - These file specifications apply to [batches](Batch) only. CHO will [store files](https://github.com/psu-libraries/cho/issues/690) in a different layout. CHO will organize files differently in [preservation storage](https://github.com/psu-libraries/cho/issues/793)(1.x feature).
-- See [dev notes](#dev-notes).
 
 ## File Classes / Suffixes
 - `_preservation` = preservation master
@@ -206,10 +205,3 @@ The following are examples of zipped bags and CSVs of metadata for different kin
 | workID            | collectionID                 | batchID      | Audio         | Simple Work   |
 | workID_00001      | collectionID&#124;workID     | batchID      | Audio         | Nested Work 1 |
 | workID_00002      | collectionID&#124;workID     | batchID      | Audio         | Nested Work 2 |
-
-## Dev Notes
-- `_service` and `_thumb` files are included here for reference. In MVP, they will always be pre-supplied and never generated. In CHO 1.x, they will be generated *if not present* during import. (If present during import, use supplied files and do not generate.)
-  - When generating `_service` files, always use `_redacted`, if present.
-- The checksum provided in manifest-md5.txt should be used confirm fixity once the files are imported to CHO and saved in the technical metadata.
-  - MD5 is okay to check fixity for file transfer, but not long-term storage. After ingest, all files should have an SHA-256 checksum generated and saved in the technical metadata for use in ongoing fixity processes. (1.x feature)
-- If the universal viewer is capable of rendering the files, it should use `_service` files and generate downloadable derivatives on the fly for image-based work types (1.x feature). Audio and moving image work types will come pre-supplied with an access derivative for user download.
