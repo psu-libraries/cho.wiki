@@ -1,8 +1,17 @@
-* Metadata schemas are at the work-type level.
-* Core fields will be applied to all work-types and collection objects
-* The data dictionary will contain all the possible fields and their properties. Work-type metadata schemas pull fields from the data dictionary and store customizations for that work-type. Fields can also be pulled from the data dictionary and added to individual works as needed.
-  * In MVP metadata is either editable (descriptive) or non-editable (administrative, technical, rights, etc.)
-* Controlled vocabularies will pull from source on regular basis and cached in CHO for MVP. (1.0+ will use a triple store)
-* Locally controlled vocabularies will be controlled outside of CHO and managed via input guidelines for data entry and metadata quality control. (Terms already used in the same field for the same work type can be auto-suggested based on SOLR, but that is not-MVP.)
-* Batch loads of metadata are handled via CSV. These requirements are in-flux and best documented with the [file specifications](File-Specifications) as part of import.
-  * Fileset titles are derived from filenames if there is no supplied title in CSV or if there is no CSV (GUI uploads). There should always be a title when loaded via CSV but needed to have a title for GUI uploads.
+## Basic Principles
+- Resources are described and documented by metadata that is defined by work type schemas.
+-  The data dictionary contains all possible fields that resources might have and define the field properties.
+-  Some fields are designated as core fields, all work and collection resources have these fields, regardless of their work type.
+-  Work type metadata schemas pull fields from the data dictionary and define customizations needed for different classes of resources.
+
+### MVP
+- During MVP, metadata is either editable (descriptive) or non-editable (administrative, technical, rights, etc.)
+- External controlled vocabularies will pull from source on regular basis and cached in CHO for MVP. (1.x will use a triplestore)
+- Local controlled vocabularies will be managed outside of CHO and imported/exported as CSV files. Term must be  indexed for a resource to be created.
+- Metadata for works can be created and updated in batch with CSV spreadsheets. These requirements are in-flux and best documented with the batch [file specifications](File-Specifications).
+
+## Default behavior
+- If no titles are included (work or file set), the filename is used.
+- CSV headers must use the [data dictionary label](https://cho-qa.libraries.psu.edu/data_dictionary_fields) for field names.
+  - Note: `alternate_ids` = `Identifier`
+- `batch_id` is not a CHO field, but assigned by the Digital Production Team. Most batch_id values should end in YYYY-MM-DD.
