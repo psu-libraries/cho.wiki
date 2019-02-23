@@ -1,20 +1,19 @@
-## Application
-* [Batch Management](Batch)
-* [Identifiers](Identifiers)
-* [Metadata](Metadata)
-  * [Agents](Agents)
-* Objects
+## CHO Digital Repository
+* About
+  * [Glossary](Glossary)
+  * [Presentations](Presentations-and-Posters)
+* Resources
   * [Collections](Collections)
   * [Works](Works)
-  * [File Sets](File-Sets)
-  * [Files (Specs)](File-Specifications)
-* [Roadmap](Roadmap)
-* [Glossary](Glossary)
+  * [File Sets](File-sets)
+* [Metadata](Metadata)
+  * [Agents](Agents)
+  * [Identifiers](Identifiers)
+* [Batch Management](Batch)
+  * [File Specifications](File-Specifications)
 
 ## Technical Bits
-* [Development Setup](Development-Setup)
-* [Release Process](Release-Process)
-* [Transactions](Transactions)
-
-## Presentations, Write-Ups, Etc.
- * [Presentations and Posters](Presentations-and-Posters)
+  * [Development Setup](Development-Setup)
+  * [Release Process](Release-Process)
+  * [Roadmap](Roadmap)
+  * [Transactions](Transactions)
