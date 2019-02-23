@@ -1,0 +1,11 @@
+* Resources
+  * [Collections](Collections)
+  * [Works](Works)
+  * [File Sets](File-sets)
+* [Metadata](Metadata)
+  * [Agents](Agents)
+  * [Identifiers](Identifiers)
+* [Batch Management](Batch)
+  * [File Specifications](File-Specificaitons)
+* [Roadmap](Roadmap)
+* [Glossary](Glossary)
