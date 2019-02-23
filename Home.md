@@ -2,6 +2,7 @@
 * About
   * [Glossary](Glossary)
   * [Presentations](Presentations-and-Posters)
+  * [Roadmap](Roadmap)
 * Resources
   * [Collections](Collections)
   * [Works](Works)
@@ -15,5 +16,4 @@
 ## Technical Bits
   * [Development Setup](Development-Setup)
   * [Release Process](Release-Process)
-  * [Roadmap](Roadmap)
   * [Transactions](Transactions)
