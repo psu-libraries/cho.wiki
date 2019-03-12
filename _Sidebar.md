@@ -10,6 +10,7 @@
 * [Metadata](Metadata)
   * [Agents](Agents)
   * [Identifiers](Identifiers)
+* [Management](Management)
 * [Batch Management](Batch)
   * [File Specifications](File-Specifications)
 * Development
