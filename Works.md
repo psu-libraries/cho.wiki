@@ -1,16 +1,17 @@
   * Simple Works (MVP)
-    * A work with one or more child filesets.
+    * A work with one or more file sets.
       * No nesting.
-    * Filesets may be sorted by idenitifer so that they appear in order. [post-cordination]
-    * Filesets will not show up in search results, only parent work.
-    * Descriptive metadata is attached to the work, *no descriptive metadata on the fileset*.
+    * File sets are ordered by identifier. [post-cordination]
+    * File sets will not show up in search results, only works.
+    * Descriptive metadata is attached to the work
+      * Core metadata fields can be applied to the file sets.
   * Nested works (1.X / ?)
-    * A work with two or more child works, not child filesets.
+    * A work with two or more child works, not child file sets.
       * One ore more levels of nesting.
-    * Filesets may be attached to a work at any level.
+    * File sets may be attached to a work at any level.
     * Child works may be sorted by identifier so that they appear in order. [post-cordination]
-    * Child works and filesets will not show up in search results, only parent work will display.
-    * Descriptive metadata is attached to the work, child works, and filesets.
+    * Child works and file sets will not show up in search results, only parent work will display.
+    * Descriptive metadata is attached to the work, child works, and file sets.
 
 
 ## Simple Work or Nested Work?
