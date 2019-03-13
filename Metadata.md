@@ -15,6 +15,6 @@
 - CSV headers must use the [data dictionary label](https://cho-qa.libraries.psu.edu/data_dictionary_fields) for field names.
   - Note: `alternate_ids` = `Identifier`
 - `batch_id` is not a CHO field, but assigned by the Digital Production Team. Most batch_id values should end in YYYY-MM-DD.
-- repeating fields are entered in the same cell, delimited with a pipe `|` -- no spaces
-- The `creator`, which is repeating, may also contain creator roles. Roles are delimited from their creator with a double pipe `||`.
-  - e.g. `Doe, John||au|Doe, Jane||ill`
+- repeating fields are entered in the same cell, delimited with a double pipe `||` -- no spaces
+- The `creator`, which is repeating, may also contain creator roles. Roles are delimited from their creator with a single pipe `|`.
+  - e.g. `Doe, John|au||Doe, Jane|ill`
