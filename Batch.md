@@ -11,4 +11,5 @@ Users will upload a CSV in the GUI to initiate the import. The CSV will includes
 
 ## Notes
 - A staging directory is on Isilon, connected via SMB (mapped network drive, connect to server) to upload files. CHO will mount the same directory (NFS) to read the files for import. After a user has completed the import process in the CHO GUI, the files will be deleted from the staging directory.
+- Any csv files in the ingest can be auto-loaded via a rake task in the command line.
 
