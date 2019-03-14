@@ -18,3 +18,4 @@
 - repeating fields are entered in the same cell, delimited with a double pipe `||` -- no spaces
 - The `creator`, which is repeating, may also contain creator roles. Roles are delimited from their creator with a single pipe `|`.
   - e.g. `Doe, John|au||Doe, Jane|ill`
+- Representative file sets are not explicitly included in CSV metadata or assigned an identifier
