@@ -3,6 +3,7 @@
   * Java 8
   * Ruby 2.4.1
   * Postgres 9 or later
+  * File Information Tool Set (FITS) (`brew install fits`)
 
 All of these can be installed using [Brew](https://brew.sh/). A Ruby manager is recommended for
 installing different versions of Ruby and its gems. Options here include:
