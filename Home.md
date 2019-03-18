@@ -17,4 +17,5 @@
 ## Technical Bits
   * [Development Setup](Development-Setup)
   * [Release Process](Release-Process)
+  * [Sample Bags](Sample-Bags)
   * [Transactions](Transactions)
