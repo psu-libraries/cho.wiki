@@ -13,7 +13,7 @@
 * pstma_mld_2019-03-01
   * Glass plate negative
   * One batch, containing one work.
-    * pstma_mld_mld103: includes two file sets.
+    * pstma_mld_mld103: includes one file set.
 * pstsc_01822_0000a78fb3c432e0e261a172efdff9de_2019-02-22
   * Folder of digitized archival material.
   * ~2.5 GB
