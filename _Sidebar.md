@@ -17,4 +17,5 @@
   * [Development Setup](Development-Setup)
   * [Release Process](Release-Process)
   * [Sample Bags](Sample-Bags)
+  * [Server Architecture](Cho-Servers)
   * [Transactions](Transactions)
