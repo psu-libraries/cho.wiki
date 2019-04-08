@@ -4,6 +4,8 @@
   * Ruby 2.4.1
   * Postgres 9 or later
   * File Information Tool Set (FITS) (`brew install fits`)
+  * Node (11.8.0 or later is recommended)
+  * Yarn
 
 All of these can be installed using [Brew](https://brew.sh/). A Ruby manager is recommended for
 installing different versions of Ruby and its gems. Options here include:
@@ -30,6 +32,7 @@ Clone the application and install:
     git clone
     cd cho
     bundle install
+    yarn install
 
 Ensure that postgres is installed and running, then:
 
@@ -77,6 +80,10 @@ Seed the database with the required fields and schemas:
 Start the Rails server:
 
     bundle exec rails server
+
+Start the webpacker dev server:
+
+    ./bin/webpack-dev-server --watch --colors --progress
 
 ## Running the Test Suite
 
