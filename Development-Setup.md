@@ -32,6 +32,7 @@ Clone the application and install:
     git clone
     cd cho
     bundle install
+    yarn install
 
 Ensure that postgres is installed and running, then:
 
