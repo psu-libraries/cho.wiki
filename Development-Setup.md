@@ -94,3 +94,27 @@ Start up a test instance of Solr:
 Run the test suite:
 
     bundle exec rspec
+
+## Linters
+
+We use several different linters to ensure consistent, good-quality code. Most of these are managed via the gem, Niftany, which has Rubocop (for ruby code), erb-lint, and scss-list, for erb partials and sass. Additionally, there is JS linting via eslint.
+
+Niftany will run in the CI build, but if you want to do it locally:
+
+    bundle exec niftany
+
+It will also autocorrect as well:
+
+    bundle exec niftany -a
+
+If you're doing JS code, you need to lint that separately:
+
+    yarn lint
+
+This is not run during CI presently.
+
+We can auto-configure Rubocop if we need:
+
+    bundle exec rubocop --auto-gen-config
+
+This will re-generate the `.rubocop-todo.yml` file to whitelist certain files.
