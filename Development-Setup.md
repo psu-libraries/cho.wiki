@@ -5,7 +5,7 @@
   * Postgres 9 or later
   * File Information Tool Set (FITS) (`brew install fits`)
   * Node (11.8.0 or later is recommended) (`brew install node`)
-  * Yarn
+  * Yarn (`brew install yarn`)
 
 All of these can be installed using [Brew](https://brew.sh/). A Ruby manager is recommended for
 installing different versions of Ruby and its gems. Options here include:
@@ -32,7 +32,6 @@ Clone the application and install:
     git clone
     cd cho
     bundle install
-    yarn install
 
 Ensure that postgres is installed and running, then:
 
