@@ -29,7 +29,7 @@ Once the csv files have been copied down to your local machine, you can add up t
     cat cho_metrics_collection_100000.csv | awk -F, '{gsub(/\(|\)|m|s/,"",$4)}1' | awk '{sum += $4} END {print sum}'
     cat cho_metrics_work_100.csv | awk -F, '{gsub(/\(|\)|m|s/,"",$4)}1' | awk '{sum += $4} END {print sum}' 
     
-Graphical displays of the test results are in a different [repo](https://github.com/awead/awead.github.io/tree/master/projects/fedora-tests) and should probably be moved. The charts are built using Chart.js, and modifications are required.
+Graphical displays of the test results are in a different [repo](https://github.com/awead/awead.github.io/tree/master/projects/fedora-tests) and should probably be moved. The charts are built using Chart.js, and modifications are required. For an example of these changes, see https://github.com/awead/awead.github.io/commit/7ce16956d18090e77699b702d7c0d2784813db70.
 
 To run a longer collection test with 1 million records:
 
