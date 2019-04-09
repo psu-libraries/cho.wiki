@@ -4,7 +4,7 @@
   * Ruby 2.4.1
   * Postgres 9 or later
   * File Information Tool Set (FITS) (`brew install fits`)
-  * Node (11.8.0 or later is recommended)
+  * Node (11.8.0 or later is recommended) (`brew install node`)
   * Yarn
 
 All of these can be installed using [Brew](https://brew.sh/). A Ruby manager is recommended for
