@@ -23,7 +23,18 @@ After each MVP release, run benchmark tests to capture any changes in performanc
     RAILS_ENV=production time bundle exec rake cho:benchmark:works[100]
 
 This will take several hours. When it's finished, copy the csv output files from the tmp directory to your home directory to later analysis.
-    
 
+Once the csv files have been copied down to your local machine, you can add up the total time for each test:
+
+    cat cho_metrics_collection_100000.csv | awk -F, '{gsub(/\(|\)|m|s/,"",$4)}1' | awk '{sum += $4} END {print sum}'
+    cat cho_metrics_work_100.csv | awk -F, '{gsub(/\(|\)|m|s/,"",$4)}1' | awk '{sum += $4} END {print sum}' 
     
+Graphical displays of the test results are in a different [repo](https://github.com/awead/awead.github.io/tree/master/projects/fedora-tests) and should probably be moved. The charts are built using Chart.js, and modifications are required.
+
+To run a longer collection test with 1 million records:
+
+    RAILS_ENV=production bundle exec rake cho:benchmark:reset
+    RAILS_ENV=production time bundle exec rake cho:benchmark:collections[1000000]
+
+Note that this will take over 24 hours to complete.
 
