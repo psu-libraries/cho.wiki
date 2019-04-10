@@ -20,4 +20,4 @@
   * [Server Architecture](Cho-Servers)
   * [Transactions](Transactions)
 * Accessibility
-  * [Accessibility - Wave Accessibility Tool](Wave)
+  * [Accessibility - Wave Accessibility Tool](Accessibility---Wave-Accessibility-Tool)
