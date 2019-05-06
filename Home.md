@@ -16,7 +16,11 @@
 
 ## Technical Bits
   * [Development Setup](Development-Setup)
+  * [Rake Tasks](rake-tasks)
   * [Release Process](Release-Process)
   * [Sample Bags](Sample-Bags)
   * [Server Architecture](Cho-Servers)
   * [Transactions](Transactions)
+
+## Accessibility
+  * [Wave Accessibility Tool](Accessibility---Wave-Accessibility-Tool)
