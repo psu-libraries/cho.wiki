@@ -55,41 +55,33 @@
   - [CHO v0.5.0 Release](https://github.com/psu-libraries/cho/releases/tag/v0.5.0)
 
 - [**MVP 6 - Building out the UI, Improving Batch, and Administration** [April 12, 2019]](https://github.com/psu-libraries/cho/milestone/12)
-  - Finish work on
+  - Finished work on
     - Creator roles
     - Edit forms for file sets (including delete option)
-    - Samba share for staging imports
+    - Network share for staging imports
   - Bug fixes
     - Deleting collections doesn’t make system unsearchable
     - Multiple works in a bag won’t blow up import
     - Cleanup bags after import errors
     - Fix routing error when editing collection metadata
-  - IIIF Manifests
+
   - Pages and Accessibility
     - Styling improvements to headers, links, and labels
     - Home page
-    - Improved accessibility on error pages
-    - Collecting landing page enhancements
+    - Collecting landing page enhancement wireframes
     - Work landing page enhancements, including download links for representative file
     - File set landing page enhancements, including download links for all files
   - Batch improvements
     - Validate agents
     - Update file set metadata
     - Improve roundtrip-ability
+    - Invalidate duplicate identifiers
   - Metadata changes
-    - Edit form improvements
-      - Expanded controlled vocabularies
-      - Repeating fields
+    - Implement data dictionary repeating fields on metadata edit form
     - All metadata stored as UTF-8
-    - Implement all data dictionary properties (required to save, required to publish, index type, order_index)
   - Administration
-    - New work type for books
     - Ordering of works, file sets, and files
-    - Workflow for publishing collections
-    - Persistent URLs for works (ARKs)
-    - Public user roles
-      - PSU users
-      - General public
+    - Public user roles for general public and PSU users
 
 - [**MVP 7 - User Roles, Discovery Improvements, and File Processing** [June 21, 2019]](https://github.com/psu-libraries/cho/milestone/13)
   - Pages / UI
@@ -97,8 +89,10 @@
     - Nav menus for:
       - Public users
       - Application users
+    - Collection landing and search pages
   - Administration
-    - Visual Resource work type
+    - Persistent URLs for resources (ARKs)
+    - Add book work types
     - Application user roles for
       - Repository manager
       - Metadata manager
@@ -106,17 +100,17 @@
       - Metadata editor
       - Submitter
     - Persistent URLs for collections (ARKs)
-    - Visibility settings for works and collections
+    - Access rights settings for resources and collections
     - Collection-level administrative metadata and files
-    - Backup and recovery strategy
+    - Workflow for publishing collections
   - Metadata
     - Manage local controlled vocabularies
     - Brief metadata displays
     - Improved dropdown for controlled vocabularies on metadata edit forms
     - Improved work type schemas
     - Model non-descriptive metadata
+    - Expanded controlled vocabularies
   - Batch import improvements
-    - Invalidate duplicate identifiers
     - Warnings for missing preservation files
     - Use data dictionary labels or display names as case-insensitive CSV headers (presently just labels)
   - Discovery
@@ -130,7 +124,19 @@
     - Extracted text files are names according to file specs
     - Preservation-redacted used over preservation if present in file set for derivatives, including       text extraction
     - Checksums and mime type derivation 
-   
+  - UI/UX
+    - Improved accessibility on error pages
+    - Miscellaneous accessibility improvements
+
+- [**MVP 8 - IIIF and Final Production Details ** [September 13, 2019]](https://github.com/psu-libraries/cho/milestone/14)
+  - IIIF Image and Presentation API
+  - IIIF universal viewer
+    - Transcripts
+    - Image API
+    - Presentation API
+    - 3D objects
+  - Work type for visual resources (VRA Core)
+  - Backup and recovery strategy
 - [**1.x - Migration Ready**](https://github.com/psu-libraries/cho/milestone/5)
   - gallery view for catalog
   - Mediated workflows
@@ -139,11 +145,6 @@
   - Support for large files, import and download
   - JavaScript UI improvements
   - OAI-PMH
-  - IIIF universal viewer
-    - Transcripts
-    - Image API
-    - Presentation API
-    - 3D objects
   - Citation export
   - Sharing works and collections
   - Set custom thumbnails
