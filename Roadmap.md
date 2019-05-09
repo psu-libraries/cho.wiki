@@ -127,8 +127,7 @@
   - UI/UX
     - Improved accessibility on error pages
     - Miscellaneous accessibility improvements
-
-- [**MVP 8 - IIIF and Final Production Details ** [September 13, 2019]](https://github.com/psu-libraries/cho/milestone/14)
+- [**MVP 8 - IIIF and Final Production Details** [September 13, 2019]](https://github.com/psu-libraries/cho/milestone/14)
   - IIIF Image and Presentation API
   - IIIF universal viewer
     - Transcripts
