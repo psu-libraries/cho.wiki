@@ -19,3 +19,4 @@
 - The `creator`, which is repeating, may also contain creator roles. Roles are delimited from their creator with a single pipe `|`.
   - e.g. `Doe, John|au||Doe, Jane|ill`
 - Representative file sets are not explicitly included in CSV metadata or assigned an identifier
+- As of 2019-06, the `access_rights` field name cannot be changed without breaking the application. The application uses this field to control access to collections and resources via application roles. This strategy may change in future...
