@@ -11,6 +11,7 @@
   * [Agents](Agents)
   * [Identifiers](Identifiers)
 * [Management](Management)
+  * [User Roles](Roles)
 * [Batch Management](Batch)
   * [File Specifications](File-Specifications)
 * Development
