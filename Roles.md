@@ -2,6 +2,8 @@
 
 As described in [#684](https://github.com/psu-libraries/cho/issues/684) on 2019-06-05.
 
+Collection editor(s) and collection submitter(s) are managed via administrative metadata on the collection itself.
+
 - repository manager (repository-wide role)
   - super admin
   - export metadata and objects as bags (for entire collections and individual or groups of resources, including restricted objects)
