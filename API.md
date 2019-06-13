@@ -4,11 +4,11 @@
 
 Currently applies to archival, library, and curated collections, but this is subject to change.
 
-Landing Page
+### Landing Page
 
     GET /catalog/:id
 
-Create
+### Create
 
     POST /archival_collections
 
