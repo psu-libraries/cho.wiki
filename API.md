@@ -12,28 +12,25 @@ Currently applies to archival, library, and curated collections, but this is sub
 
     POST /archival_collections
 
-New collection
+### New collection
 
     GET /archival_collections/new
 
-Edit collection
+### Edit collection
 
     GET /archival_collections/:id/edit
 
-Update collection
+### Update collection
 
     PATCH /archival_collections/:id
     PUT   /archival_collections/:id
 
-Browse collection
+### Browsing and searching collections
 
     GET /archival_collections/:id/resources
-
-Search collection
-
     GET /archival_collections/:id/resources?utf8=✓&search_field=all_fields&q=foo
 
-IIIF manifest
+### IIIF manifest
 
     GET /archival_collections/:id/manifest.json
 
