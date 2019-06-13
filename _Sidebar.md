@@ -21,5 +21,6 @@
   * [Sample Bags](Sample-Bags)
   * [Server Architecture](Cho-Servers)
   * [Transactions](Transactions)
+  * [API](API)
 * Accessibility
   * [Accessibility - Wave Accessibility Tool](Accessibility---Wave-Accessibility-Tool)
