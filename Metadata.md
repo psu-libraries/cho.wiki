@@ -18,5 +18,7 @@
 - repeating fields are entered in the same cell, delimited with a double pipe `||` -- no spaces
 - The `creator`, which is repeating, may also contain creator roles. Roles are delimited from their creator with a single pipe `|`.
   - e.g. `Doe, John|au||Doe, Jane|ill`
-- Representative file sets are not explicitly included in CSV metadata or assigned an identifier
+- File sets and Files that are not assigned metadata or listed in a CSV or assigned an identifier, but are in a bag
+  - Representative file sets
+  - `_media` files
 - As of 2019-06, the `access_rights` field name cannot be changed without breaking the application. The application uses this field to control access to collections and resources via application roles. This strategy may change in future...
