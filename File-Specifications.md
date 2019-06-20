@@ -14,14 +14,14 @@
   - Normal file sets require a `_preservation` or `_service` file to be present. CHO derives normal file sets from the unique characters in the filenames, minus the extension and base. This is usually an incremental counter such as 0000_000.
   - Representative file sets require an `_access` file to be present. CHO derives representative file sets from filenames with identifiers, suffixes, and *no incremental counters*.  Representative file sets do not need metatdata as they are already described with work-level metadata.
 - File Suffixes ([Classes map to PCDM Use](https://pcdm.org/2015/05/12/use) [[RDF]](https://github.com/duraspace/pcdm/blob/master/pcdm-ext/use.rdf))
-  - `_preservation` = preservation master
+  - `_preservation` = preservation master (master preservation file, e.g. tiff, wav, avi)
   - `_preservation-redacted` = redacted preservation master
-  - `_service` = service master
-  - `_text` = plain text version, transcription
-  - `_access` = access derivative,  for user download
+  - `_service` = service master, access master (master service file for viewers, e.g. jp2, dv)
+  - `_access` = access derivative for user download (e.g. pdf, jpg)
   - `_thumb` = display thumbnail
-  - `_front` | `_back` = front or back image of physical media originally containing the object
-  - `_admin` = administrative file
+  - `_text` = plain text, transcription, OCR output
+  - `_caption` = time-coded captions for a media file (e.g. vtt, srt)
+  - `_media` = images of the original physical media or housing
 
 ## Example Batches
 
