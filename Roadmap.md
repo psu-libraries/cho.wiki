@@ -64,78 +64,92 @@
     - Multiple works in a bag won’t blow up import
     - Cleanup bags after import errors
     - Fix routing error when editing collection metadata
-
   - Pages and Accessibility
     - Styling improvements to headers, links, and labels
     - Home page
     - Collecting landing page enhancement wireframes
     - Work landing page enhancements, including download links for representative file
     - File set landing page enhancements, including download links for all files
-  - Batch improvements
-    - Validate agents
-    - Update file set metadata
-    - Improve roundtrip-ability
-    - Invalidate duplicate identifiers
   - Metadata changes
     - Implement data dictionary repeating fields on metadata edit form
     - All metadata stored as UTF-8
   - Administration
     - Ordering of works, file sets, and files
     - Public user roles for general public and PSU users
+    - Batch improvements
+      - Validate agents
+      - Update file set metadata
+      - Improve roundtrip-ability
+      - Invalidate duplicate identifiers
 
 - [**MVP 7 - User Roles, Discovery Improvements, and File Processing** [June 21, 2019]](https://github.com/psu-libraries/cho/milestone/13)
+  - Resources and Collections   
+    - Collection landing pages
+      - Paging resources (results) in a collection
+      - Browsing within collections
+      - Representative image
+      - Searching within collections
+    - Implement access rights (public, PSU, restricted) for resources and collections
+  - Discovery and Metadata
+    - Basic search
+    - Improve indexing and display of EDTF dates
+    - Confirm to delete agents
+    - Improve handling of agent names with punctuation
+  - Accessibility and UI/UX improvements
+    - Improve button style and action consistency
+    - UI review and creation of style inventory
+    - File uploading labeling for screen readers improved
+    - Text for the link to currently deployed release in the footer has been improved for screen readers
+  - Administration and Ingest
+    - Make FITS characterization service a transaction
+    - Enable hardcoded default metadata values and properties
+    - Update Matomo id for each CHO server environment (stage, qa, production)
+  - File Processing (Transactions)
+    - FITS characterization when adding files to the existing file set
+- [**MVP 8 - IIIF and Final Production Details** [September 13, 2019]](https://github.com/psu-libraries/cho/milestone/14)
   - Pages / UI
-    - About page
-    - Nav menus for:
+    - About page, including privacy statement
+    - Navigation menus for:
       - Public users
-      - Application users
-    - Collection landing and search pages
+      - Application users, based on user role
   - Administration
     - Persistent URLs for resources (ARKs)
-    - Add book work types
     - Application user roles for
       - Repository manager
       - Metadata manager
       - Collection manager
       - Metadata editor
       - Submitter
-    - Persistent URLs for collections (ARKs)
-    - Access rights settings for resources and collections
-    - Collection-level administrative metadata and files
+    - Administrative files and metadata for resources and collections
     - Workflow for publishing collections
+    - Batch import improvements
+      - Warnings for missing preservation files
+    - File Processing (Transactions)
+      - Text-extraction enhancements (Tika via FITS, tracking failures, naming outputs according to files specs, defer to `redacted` preservation files)
+      - Checksums and mime type derivation
   - Metadata
     - Manage local controlled vocabularies
     - Brief metadata displays
     - Improved dropdown for controlled vocabularies on metadata edit forms
-    - Improved work type schemas
-    - Model non-descriptive metadata
+    - Enhance data dictionary with additional descriptive metadata fields and refine work type schemas
+    - Add book work type
+    - Enhance support for audio and video work types
     - Expanded controlled vocabularies
-  - Batch import improvements
-    - Warnings for missing preservation files
-    - Use data dictionary labels or display names as case-insensitive CSV headers (presently just labels)
-  - Discovery
-    - Configure Blacklight basic search
-    - Improved date indexing and display
-    - All works within a collection are listed, even those using an alternate identifier that is mapped
-  - File Processing (Transactions)
-    - FITS characterization when adding files to existing file set
-    - Use FITS instead of TIKA directly for text extraction
-    - Tracking failed transactions
-    - Extracted text files are names according to file specs
-    - Preservation-redacted used over preservation if present in file set for derivatives, including       text extraction
-    - Checksums and mime type derivation 
+    - Enhance data dictionary with administrative metadata fields
   - UI/UX
     - Improved accessibility on error pages
-    - Miscellaneous accessibility improvements
-- [**MVP 8 - IIIF and Final Production Details** [September 13, 2019]](https://github.com/psu-libraries/cho/milestone/14)
+  
+- [**MVP 9**](https://github.com/psu-libraries/cho/milestone/15)
   - IIIF Image and Presentation API
   - IIIF universal viewer
     - Transcripts
     - Image API
     - Presentation API
     - 3D objects
-  - Work type for visual resources (VRA Core)
+  - Make all homepage elements live and actionable
+  - Tombstones
   - Backup and recovery strategy
+
 - [**1.x - Migration Ready**](https://github.com/psu-libraries/cho/milestone/5)
   - gallery view for catalog
   - Mediated workflows
@@ -168,23 +182,16 @@
   - Application pages with basic CMS
   - Create new work types and sub work types in the GUI
   - Geographic discovery interface
-  - Structured compound works
+  - Structured compound resources (nested resources?)
+    - Work type for visual resources (VRA Core)
   - Nested collections
   - Improved mediated workflows
   - Batch import improvements
     - Flag curated collections
   - Reporting on collections, work, files, and users by library
   - I18N for additional languages
-  - Tombstones
   - Versioning
-  - Roles
-    - Repository manager
-    - Metadata manager
-    - Collection manager
-    - Collection editor
-    - PSU WebAccess general user
-    - Public user
-
+  
 - **2.x**
 
   - Import metadata from library catalog and ArchivesSpace
