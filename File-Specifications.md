@@ -49,7 +49,7 @@ The following are file listings from example CHO batches, which consist of a ZIP
 
 
 
-| **batch_id**&#42; | **alternate_ids**&#42;&#43; | **title**&#42;&#43;   | **work_type**&#42; | **member_of_collection_ids**&#42; |
+| **batch_id**&#42; | **alternate_ids**&#42;&#43; | **title**&#42;&#43;   | **work_type**&#42; | **home_collection**&#42; |
 | ----------------- | --------------------------- | --------------------- | ------------------ | --------------------------------- |
 | pines_2018-09-03  | pst_9999999999              | Edna Bergleton Thorpe | Still_Image        | pst_99999                         |
 
@@ -93,7 +93,7 @@ The following are file listings from example CHO batches, which consist of a ZIP
 </pre>
 
 
-| **batch_id**&#42;           | **alternate_ids**&#42;&#43;                           | **title**&#42;&#43;                                      | **work_type**&#42; | **member_of_collection_ids**&#42; |
+| **batch_id**&#42;           | **alternate_ids**&#42;&#43;                           | **title**&#42;&#43;                                      | **work_type**&#42; | **home_collection**&#42; |
 | --------------------------- | ----------------------------------------------------- | -------------------------------------------------------- | ------------------ | --------------------------------- |
 | pstsc_99999_ntt7_2018-10-17 | pstsc_99999_1e172d6ff9h8d032c7e7a8241a56793c          | Percival Horace Johnson correspondence to Allen Anderson | Document           | pstsc_99999                       |
 |                             | pstsc_99999_1e172d6ff9h8d032c7e7a8241a56793c_00001_01 | Page 1                                                   |                    |                                   |
@@ -127,7 +127,7 @@ The following are file listings from example CHO batches, which consist of a ZIP
 </pre>
 
 
-| **batch_id**&#42;        | **alternate_ids**&#42;&#43; | **title**&#42;&#43;                             | **work_type**&#42; | **member_of_collection_ids**&#42; |
+| **batch_id**&#42;        | **alternate_ids**&#42;&#43; | **title**&#42;&#43;                             | **work_type**&#42; | **home_collection**&#42; |
 | ------------------------ | --------------------------- | ----------------------------------------------- | ------------------ | --------------------------------- |
 | birdsong_ntt7_2017-12-18 | pstalt_birds02              | Altoona area birdsong recording by Wally Walton | Audio              | pstal_birds                       |
 |                          | pstalt_birds02_00001_01     | Cassette 1, Side 1                              |                    |                                   |
@@ -170,7 +170,7 @@ The following are file listings from example CHO batches, which consist of a ZIP
                 |-- workID_thumb.jpg
 </pre>
 
-| **alternate_ids** | **member_of_collection_ids** | **batch_id** | **work_type** | **title**     |
+| **alternate_ids** | **home_collection** | **batch_id** | **work_type** | **title**     |
 | ----------------- | ---------------------------- | ------------ | ------------- | ------------- |
 | workID            | collectionID                 | batchID      | Document      | Simple Work   |
 | workID_00001      | collectionID&#124;workID     | batchID      | Document      | Nested Work 1 |
@@ -202,7 +202,7 @@ The following are file listings from example CHO batches, which consist of a ZIP
 
 </pre>
 
-| **alternate_ids** | **member_of_collection_ids** | **batch_id** | **work_type** | **title**     |
+| **alternate_ids** | **home_collection** | **batch_id** | **work_type** | **title**     |
 | ----------------- | ---------------------------- | ------------ | ------------- | ------------- |
 | workID            | collectionID                 | batchID      | Audio         | Simple Work   |
 | workID_00001      | collectionID&#124;workID     | batchID      | Audio         | Nested Work 1 |
