@@ -22,3 +22,4 @@
   - Representative file sets
   - `_media` files
 - As of 2019-06, the `access_rights` field name cannot be changed without breaking the application. The application uses this field to control access to collections and resources via application roles. This strategy may change in future...
+- Only an `All Fields` search will search extracted text, is excluded from all other searches
